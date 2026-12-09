@@ -26,8 +26,8 @@
 <meta name="twitter:image" content="https://happytime1991.github.io/creator-revenue-calculator/assets/og-image.png">
 
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070a12'/%3E%3Cpath d='M32 15v34M18 25h20a7 7 0 0 1 0 14H18' stroke='%237cf5a8' stroke-width='6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
-<link rel="preload" href="assets/style.css?v=6" as="style">
-<link rel="stylesheet" href="assets/style.css?v=6">
+<link rel="preload" href="assets/style.css?v=7" as="style">
+<link rel="stylesheet" href="assets/style.css?v=7">
 
 <!-- AdSense: paste the ca-pub-… loader script here once the account is approved. -->
 </head>
@@ -427,6 +427,43 @@
   </section>
 
   <!-- ============ FAQ ============ -->
+  <!-- ============ EMBED ============ -->
+  <section id="embed">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">For writers &amp; community owners</span>
+        <h2>Embed this calculator on your site</h2>
+        <p class="sub">Drop one iframe into a blog post, a Notion page or a creator forum and your readers get Shorts, TikTok and Reels revenue per month without leaving your page. Free, no ads of its own, and it links back here.</p>
+      </div>
+      <div class="card pad">
+        <div class="embed-grid">
+          <div>
+            <div class="code-head"><span class="lbl">Live preview</span></div>
+            <div class="embed-preview">
+              <iframe src="embed.html" title="Creator revenue calculator — embed preview" loading="lazy"></iframe>
+            </div>
+          </div>
+          <div>
+            <div class="code-head"><span class="lbl">Iframe code</span></div>
+            <pre class="code-box"><code id="embedCode">&lt;iframe src="https://happytime1991.github.io/creator-revenue-calculator/embed.html"
+        title="Creator revenue calculator — Shorts, TikTok &amp; Reels"
+        width="100%" height="420"
+        style="border:0;border-radius:14px;max-width:520px;width:100%"
+        loading="lazy"&gt;&lt;/iframe&gt;</code></pre>
+            <div class="embed-actions">
+              <button class="embed-btn" type="button" id="copyEmbed">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5.5" y="5.5" width="8" height="8" rx="1.6"/><path d="M10.5 3.5v-.9A1.6 1.6 0 0 0 8.9 1H3.6A1.6 1.6 0 0 0 2 2.6v5.3a1.6 1.6 0 0 0 1.6 1.6h.9"/></svg>
+                Copy Embed Code
+              </button>
+              <a class="embed-link" href="embed.html" target="_blank" rel="noopener">Open the widget on its own →</a>
+            </div>
+            <p class="small" style="margin-top:11px">Works from 300px wide and stacks on mobile. Rates and FX inside the widget are the same 2026 benchmarks used on this page.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="faq">
     <div class="wrap">
       <div class="section-head">
@@ -820,6 +857,41 @@ document.addEventListener("DOMContentLoaded", function () {
     renderCompare();
   });
 });
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var btn = document.getElementById("copyEmbed");
+  var code = document.getElementById("embedCode");
+  if (!btn || !code) return;
+  var original = btn.innerHTML;
+  function flash(msg){
+    btn.textContent = msg;
+    setTimeout(function(){ btn.innerHTML = original; }, 1600);
+  }
+  function copy(text){
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve, reject){
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); resolve(); } catch(e){ reject(e); }
+      document.body.removeChild(ta);
+    });
+  }
+  btn.addEventListener("click", function(){
+    copy(code.textContent)
+      .then(function(){ flash("Copied to clipboard"); })
+      .catch(function(){ flash("Press Ctrl+C to copy"); });
+  });
+})();
 </script>
 
 <script type="application/ld+json">

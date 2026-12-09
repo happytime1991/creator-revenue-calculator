@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creator revenue calculator — embeddable widget</title>
+<meta name="description" content="Embeddable calculator for YouTube Shorts, TikTok Creator Rewards and Instagram Reels revenue, using 2026 RPM benchmarks.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#070a12">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070a12'/%3E%3Cpath d='M32 15v34M18 25h20a7 7 0 0 1 0 14H18' stroke='%237cf5a8' stroke-width='6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#070a12;
+  --surface:#101725;
+  --surface-2:#151d2e;
+  --line:rgba(255,255,255,.09);
+  --line-strong:rgba(255,255,255,.18);
+  --text:#e9eef9;
+  --muted:#95a2b9;
+  --mint:#7cf5a8;
+  --violet:#b6a6ff;
+  --radius:14px;
+  --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg);color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Liberation Sans",sans-serif;
+  font-size:15px;line-height:1.5;padding:10px;
+  background-image:radial-gradient(420px 260px at 8% -20%,rgba(124,245,168,.10),transparent 62%),
+                   radial-gradient(420px 260px at 92% -10%,rgba(182,166,255,.12),transparent 60%);
+  background-repeat:no-repeat;
+}
+a{color:var(--mint);text-decoration:none}
+a:hover{text-decoration:underline}
+.widget{
+  background:linear-gradient(180deg,var(--surface),var(--surface-2));
+  border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:0 16px 40px -26px rgba(0,0,0,.95);
+  padding:13px;display:flex;flex-direction:column;gap:10px;
+}
+.tabs{display:flex;gap:3px;padding:3px;background:rgba(255,255,255,.045);border:1px solid var(--line);border-radius:10px}
+.tabs button{
+  flex:1 1 0;appearance:none;border:0;background:transparent;color:var(--muted);
+  font:inherit;font-size:12px;font-weight:700;padding:7px 3px;border-radius:8px;cursor:pointer;
+  transition:background .15s,color .15s;white-space:nowrap;
+}
+.tabs button:hover{color:var(--text)}
+.tabs button.is-active{background:linear-gradient(180deg,rgba(124,245,168,.20),rgba(124,245,168,.10));color:var(--mint);box-shadow:inset 0 0 0 1px rgba(124,245,168,.34)}
+.tabs button:focus-visible{outline:2px solid var(--mint);outline-offset:2px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.field{display:block}
+.field>span{display:block;font-size:11.5px;font-weight:700;color:#b6c2d6;margin-bottom:4px}
+.input-wrap{display:flex;align-items:center;background:#0a0f1b;border:1px solid var(--line-strong);border-radius:10px;padding:0 3px 0 12px}
+.input-wrap:focus-within{border-color:rgba(124,245,168,.6);box-shadow:0 0 0 3px rgba(124,245,168,.13)}
+.input-wrap input{flex:1 1 auto;min-width:0;background:transparent;border:0;color:var(--text);font:inherit;font-size:18px;font-weight:700;font-family:var(--mono);padding:9px 0;outline:none}
+.input-wrap .unit{flex:0 0 auto;color:var(--muted);font-size:12px;font-weight:700;padding:0 9px;font-family:var(--mono)}
+select{
+  appearance:none;width:100%;background:#0a0f1b url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5l5-5' fill='none' stroke='%2395a2b9' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 11px center;
+  border:1px solid var(--line-strong);border-radius:10px;color:var(--text);font:inherit;font-size:12.5px;font-weight:600;
+  padding:9px 30px 9px 11px;outline:none;cursor:pointer;text-overflow:ellipsis;
+}
+select:focus-visible{border-color:rgba(124,245,168,.6);box-shadow:0 0 0 3px rgba(124,245,168,.13)}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chips button{
+  appearance:none;background:rgba(255,255,255,.04);border:1px solid var(--line);color:#b6c2d6;
+  font:inherit;font-size:11.5px;font-weight:700;font-family:var(--mono);padding:4px 9px;border-radius:999px;cursor:pointer;
+}
+.chips button:hover{background:rgba(124,245,168,.1);border-color:rgba(124,245,168,.35);color:var(--mint)}
+.results{display:flex;flex-direction:column;gap:6px}
+.r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:baseline;background:rgba(255,255,255,.028);border:1px solid var(--line);border-radius:9px;padding:8px 11px}
+.r .k{font-size:12.5px;font-weight:650;color:#b6c2d6}
+.r .v{font-family:var(--mono);font-size:15px;font-weight:800;text-align:right;white-space:nowrap;letter-spacing:-.02em}
+.r .n{grid-column:1/-1;font-size:11px;color:#7f8da6;line-height:1.4}
+.r.main{background:linear-gradient(135deg,rgba(124,245,168,.14),rgba(182,166,255,.08));border-color:rgba(124,245,168,.34)}
+.r.main .v{color:var(--mint);font-size:clamp(21px,5.4vw,27px)}
+.foot{margin:0;font-size:11px;color:#7f8da6;line-height:1.45}
+.credit{margin:0;padding-top:9px;border-top:1px solid var(--line);font-size:11.5px;color:#7f8da6;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.credit a{font-weight:700}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (max-width:330px){.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="widget">
+  <div class="tabs" role="tablist" aria-label="Platform">
+    <button type="button" role="tab" class="is-active" data-platform="shorts" aria-selected="true">YouTube Shorts</button>
+    <button type="button" role="tab" data-platform="tiktok" aria-selected="false">TikTok</button>
+    <button type="button" role="tab" data-platform="reels" aria-selected="false">Reels</button>
+  </div>
+
+  <div class="row">
+    <select id="country" aria-label="Audience country"></select>
+    <select id="cur" aria-label="Display currency">
+      <option value="USD">USD</option>
+      <option value="KRW">KRW</option>
+      <option value="EUR">EUR</option>
+      <option value="GBP">GBP</option>
+      <option value="JPY">JPY</option>
+    </select>
+  </div>
+
+  <label class="field">
+    <span>Monthly views <span style="font-weight:500;color:#7f8da6">· total, not per video</span></span>
+    <div class="input-wrap">
+      <input id="views" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" value="1,000,000">
+      <span class="unit">views</span>
+    </div>
+  </label>
+
+  <div class="chips" aria-label="Quick amounts">
+    <button type="button" data-views="100000">100K</button>
+    <button type="button" data-views="1000000">1M</button>
+    <button type="button" data-views="5000000">5M</button>
+    <button type="button" data-views="10000000">10M</button>
+    <button type="button" data-views="100000000">100M</button>
+  </div>
+
+  <div class="results" aria-live="polite">
+    <div class="r main">
+      <span class="k" id="k1">Monthly ad revenue</span>
+      <span class="v" id="v1">$330</span>
+      <span class="n" id="n1">1M views × $0.33 RPM</span>
+    </div>
+    <div class="r">
+      <span class="k">RPM per 1,000 views</span>
+      <span class="v" id="v2">$0.33</span>
+    </div>
+    <div class="r">
+      <span class="k">Per year at this rate</span>
+      <span class="v" id="v3">$3,960</span>
+    </div>
+  </div>
+
+  <p class="foot" id="foot">2026 benchmark RPM for a general-interest channel, after the platform's cut. Rates verified 10 Dec 2026.</p>
+
+  <p class="credit">
+    <a href="https://happytime1991.github.io/creator-revenue-calculator/" target="_blank" rel="noopener">Calculator by CreatorCalc</a>
+    <span>Free · no data sent</span>
+  </p>
+</div>
+
+<script src="assets/calc.js?v=6" defer></script>
+<script>
+document.addEventListener("DOMContentLoaded", function(){
+  if (!window.CRC) return;
+  var $ = function(id){ return document.getElementById(id); };
+  var platform = "shorts";
+  var cur = "USD";
+
+  CRC.fillSelect($("country"), CRC.countries, "id", "name");
+  $("country").value = "us";
+
+  function parseViews(){
+    var n = parseFloat(($("views").value || "").replace(/[^0-9.]/g, ""));
+    return isFinite(n) && n >= 0 ? n : 0;
+  }
+
+  function render(){
+    var views = parseViews();
+    var res = CRC.revenue({ platform: platform, country: $("country").value, niche: "general", views: views });
+    var dp = res.rpm < 1 ? 2 : 2;
+
+    $("v1").textContent = CRC.money(res.monthly, cur);
+    $("v2").textContent = CRC.money(res.rpm, cur, dp);
+    $("v3").textContent = CRC.money(res.yearly, cur);
+
+    if (platform === "tiktok") {
+      $("k1").textContent = "Monthly Creator Rewards";
+      $("n1").textContent = CRC.num(views) + " views · " + CRC.num(res.billedViews) +
+        " qualified (70%) × " + CRC.money(res.rpm, cur, 2) + " RPM";
+      $("foot").textContent = "TikTok pays only on qualified views from videos of 1 minute or more. " +
+        (res.available ? "" : "Creator Rewards is not open in this country — the global mix rate is shown instead.");
+    } else if (platform === "reels") {
+      $("k1").textContent = "Monthly Reels bonus";
+      $("n1").textContent = CRC.num(views) + " views × " + CRC.money(res.rpm, cur, 3) + " RPM";
+      $("foot").textContent = "Instagram has no open ad-share for Reels: this is the invite-only bonus band, so most creators earn nothing here.";
+    } else {
+      $("k1").textContent = "Monthly ad revenue";
+      $("n1").textContent = CRC.num(views) + " views × " + CRC.money(res.rpm, cur, 2) + " RPM";
+      $("foot").textContent = "2026 benchmark RPM for a general-interest channel, after YouTube's 45% cut. Verified 10 Dec 2026.";
+    }
+  }
+
+  document.querySelectorAll("[data-platform]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      platform = btn.getAttribute("data-platform");
+      document.querySelectorAll("[data-platform]").forEach(function(b){
+        var on = b === btn;
+        b.classList.toggle("is-active", on);
+        b.setAttribute("aria-selected", on ? "true" : "false");
+      });
+      render();
+    });
+  });
+
+  document.querySelectorAll("[data-views]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      $("views").value = Number(btn.getAttribute("data-views")).toLocaleString("en-US");
+      render();
+    });
+  });
+
+  $("views").addEventListener("input", render);
+  $("views").addEventListener("blur", function(){
+    $("views").value = Math.round(parseViews()).toLocaleString("en-US");
+    render();
+  });
+  $("country").addEventListener("change", render);
+  $("cur").addEventListener("change", function(){ cur = this.value; render(); });
+
+  render();
+});
+</script>
+</body>
+</html>
