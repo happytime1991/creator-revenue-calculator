@@ -1,0 +1,926 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creator Revenue &amp; Sponsorship Calculator (2026 Rates)</title>
+<meta name="description" content="Estimate YouTube Shorts, TikTok and Instagram Reels revenue per 1,000 views, price a sponsored post, and compare 1M views across platforms with 2026 rates.">
+<link rel="canonical" href="https://happytime1991.github.io/creator-revenue-calculator/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#070a12">
+<meta name="author" content="CreatorCalc">
+
+<!-- Open Graph / social -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CreatorCalc">
+<meta property="og:title" content="Creator Revenue &amp; Sponsorship Calculator (2026 Rates)">
+<meta property="og:description" content="What do Shorts, TikTok and Reels views pay in 2026? Estimate ad revenue per 1,000 views, price a brand deal, and compare 1M views across platforms.">
+<meta property="og:url" content="https://happytime1991.github.io/creator-revenue-calculator/">
+<meta property="og:image" content="https://happytime1991.github.io/creator-revenue-calculator/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CreatorCalc — YouTube Shorts, TikTok and Reels revenue and sponsorship rate calculator">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Creator Revenue &amp; Sponsorship Calculator (2026 Rates)">
+<meta name="twitter:description" content="Shorts $0.33, TikTok $0.85 per 1,000 views in the US — and a brand-deal calculator that shows what your views are worth to a sponsor.">
+<meta name="twitter:image" content="https://happytime1991.github.io/creator-revenue-calculator/assets/og-image.png">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070a12'/%3E%3Cpath d='M32 15v34M18 25h20a7 7 0 0 1 0 14H18' stroke='%237cf5a8' stroke-width='6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/style.css" as="style">
+<link rel="stylesheet" href="assets/style.css">
+
+<!-- AdSense: paste the ca-pub-… loader script here once the account is approved. -->
+</head>
+<body>
+<a class="skip" href="#revenue">Skip to the calculator</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="./" aria-label="CreatorCalc home">
+      <span class="brand-mark" aria-hidden="true">C</span><span class="brand-text">Creator<span>Calc</span></span>
+    </a>
+    <nav class="head-nav" aria-label="Sections">
+      <a href="./" aria-current="page">Calculator</a>
+      <a href="youtube-shorts-money-calculator.html">Shorts</a>
+      <a href="tiktok-money-calculator.html">TikTok</a>
+      <a href="influencer-sponsorship-rate-calculator.html">Sponsorship</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">2026 rates · verified 10 December 2026</span>
+        <h1>Creator Revenue &amp; Sponsorship Calculator</h1>
+        <p class="lead">What a million views actually pays on YouTube Shorts, TikTok and Instagram Reels — plus the number that matters more: what a brand should pay <em>you</em> for one post.</p>
+        <p class="hero-note">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1.5l2 4.1 4.5.6-3.3 3.2.8 4.5L8 11.8l-4 2.1.8-4.5L1.5 6.2 6 5.6 8 1.5z" stroke="#7cf5a8" stroke-width="1.3" stroke-linejoin="round"/></svg>
+          <span>Every rate is sourced, dated and linked. Nothing you type leaves your browser.</span>
+        </p>
+      </div>
+      <div class="hero-stats">
+        <div class="stat mint"><span>YouTube Shorts · US audience</span><b>$0.33</b></div>
+        <div class="stat violet"><span>TikTok Creator Rewards · US</span><b>$0.85</b></div>
+        <div class="stat amber"><span>Instagram Reels · bonus invitees</span><b>$0.01–0.16</b></div>
+        <div class="stat"><span>Brand-deal CPM · median 2026</span><b>$6.7–74</b></div>
+        <p class="tiny" style="margin:2px 0 0">Per 1,000 views unless noted. Sources in <a href="#sources">Where the numbers come from</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap ad-slot" aria-hidden="true"><!-- AdSense Slot: leaderboard under the hero (paste the responsive ad unit here) --></div>
+
+  <!-- ============ 1. REVENUE ============ -->
+  <section id="revenue">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Calculator 1</span>
+        <h2>Views → estimated ad revenue</h2>
+        <p class="sub">Pick a platform, the country your viewers are in, and your monthly views. The RPM slider starts at the 2026 benchmark for that combination — drag it to match your own dashboard.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div class="tabs" role="tablist" aria-label="Platform">
+            <button class="tab" role="tab" data-platform="shorts" aria-selected="true"><span class="dot"></span>YouTube Shorts</button>
+            <button class="tab" role="tab" data-platform="tiktok" aria-selected="false"><span class="dot"></span>TikTok Creator Rewards</button>
+            <button class="tab" role="tab" data-platform="reels" aria-selected="false"><span class="dot"></span>Instagram Reels</button>
+          </div>
+          <span class="pill" id="revPill">USD</span>
+        </div>
+
+        <div class="calc-grid">
+          <div class="calc-inputs">
+            <div class="two-col">
+              <div class="field">
+                <label for="revCountry">Audience country</label>
+                <select id="revCountry"></select>
+              </div>
+              <div class="field">
+                <label for="revNiche">Niche</label>
+                <select id="revNiche"></select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="revViews">Monthly views <span class="hint">total, not per video</span></label>
+              <div class="input-wrap">
+                <input class="big" id="revViews" type="text" inputmode="numeric" autocomplete="off" value="1,000,000" aria-describedby="revViewsHint">
+              </div>
+              <div class="chips" id="revChips">
+                <button class="chip" data-views="100000">100K</button>
+                <button class="chip on" data-views="1000000">1M</button>
+                <button class="chip" data-views="5000000">5M</button>
+                <button class="chip" data-views="10000000">10M</button>
+                <button class="chip" data-views="50000000">50M</button>
+              </div>
+              <p class="tiny" id="revViewsHint" style="margin-top:8px">TikTok counts only qualified views (5s+ in the For You feed) — the calculator applies a 70% pass rate.</p>
+            </div>
+
+            <div class="field">
+              <span class="label" id="revRpmLabel">Your RPM (per 1,000 views) <span class="hint" id="revRpmHint">suggested: $0.33</span></span>
+              <div class="range-row">
+                <input id="revRpm" type="range" min="0.01" max="1.5" step="0.01" value="0.33" aria-labelledby="revRpmLabel">
+                <output class="range-val" id="revRpmVal" for="revRpm">$0.33</output>
+              </div>
+              <p class="tiny" style="margin-top:6px">A creator's RPM is revenue after the platform's cut, per 1,000 views — not the CPM advertisers pay.</p>
+            </div>
+          </div>
+
+          <div class="calc-out">
+            <div class="result-main">
+              <div class="k">Estimated monthly revenue</div>
+              <div class="v" id="revMain">$330<small>USD</small></div>
+              <div class="s" id="revMainSub">1,000,000 views × $0.33 RPM</div>
+            </div>
+
+            <div class="kv">
+              <div class="box"><div class="k">Per year</div><div class="v" id="revYear">$3,960</div></div>
+              <div class="box"><div class="k">Per day</div><div class="v" id="revDay">$10.86</div></div>
+              <div class="box"><div class="k">Per 1,000 views</div><div class="v" id="revPer1k">$0.33</div></div>
+              <div class="box"><div class="k">Per single view</div><div class="v" id="revPerView">$0.00033</div></div>
+            </div>
+
+            <div class="cur-grid" id="revCur" aria-label="Converted to five currencies"></div>
+            <p class="tiny" id="revFx" style="margin-top:6px"></p>
+
+            <div class="note" id="revNote"></div>
+
+            <div class="actions">
+              <button class="btn primary" id="revCopy" type="button">Copy summary</button>
+              <button class="btn" id="revReset" type="button">Reset RPM</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 2. SPONSORSHIP ============ -->
+  <section id="sponsorship">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Calculator 2</span>
+        <h2>Sponsorship &amp; brand-deal rate</h2>
+        <p class="sub">Ad revenue is pocket money next to one good brand deal. Enter your follower count and the views a sponsored post really gets, and you get the fee range 2026 deals are closing at — plus the CPM a brand will compute behind the scenes.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h3>What should you charge?</h3>
+          <span class="pill violet" id="spTierPill">Macro · 100K–1M followers</span>
+        </div>
+        <div class="calc-grid">
+          <div class="calc-inputs">
+            <div class="two-col">
+              <div class="field">
+                <label for="spPlatform">Platform</label>
+                <select id="spPlatform">
+                  <option value="instagram">Instagram Reels</option>
+                  <option value="tiktok">TikTok</option>
+                  <option value="youtube">YouTube</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="spNiche">Niche</label>
+                <select id="spNiche"></select>
+              </div>
+            </div>
+
+            <div class="two-col">
+              <div class="field">
+                <label for="spFollowers">Followers / subscribers</label>
+                <input class="big" id="spFollowers" type="text" inputmode="numeric" autocomplete="off" value="250,000">
+              </div>
+              <div class="field">
+                <label for="spViews">Average views per post <span class="hint" id="spViewsHint">typical: 52K</span></label>
+                <input class="big" id="spViews" type="text" inputmode="numeric" autocomplete="off" value="52,000">
+              </div>
+            </div>
+
+            <div class="two-col">
+              <div class="field">
+                <label for="spEng">Engagement rate <span class="hint">% of views</span></label>
+                <input id="spEng" type="text" inputmode="decimal" autocomplete="off" value="2.9" aria-describedby="spEngHint">
+                <p class="tiny" id="spEngHint" style="margin-top:6px">Likes + comments + shares ÷ views. Benchmark: Reels 2.9%, TikTok 7.6%, YouTube 3.7%.</p>
+              </div>
+              <div class="field">
+                <label>Add-ons the brand asked for</label>
+                <div style="display:grid;gap:6px;font-size:13.5px;color:var(--muted)">
+                  <label style="display:flex;gap:8px;align-items:center;font-weight:500;margin:0"><input type="checkbox" id="addUsage"> Usage rights (+25%)</label>
+                  <label style="display:flex;gap:8px;align-items:center;font-weight:500;margin:0"><input type="checkbox" id="addExclusive"> Category exclusivity (+30%)</label>
+                  <label style="display:flex;gap:8px;align-items:center;font-weight:500;margin:0"><input type="checkbox" id="addWhitelist"> Paid-ads whitelisting (+20%)</label>
+                  <label style="display:flex;gap:8px;align-items:center;font-weight:500;margin:0"><input type="checkbox" id="addRush"> Rush delivery (+15%)</label>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-out">
+            <div class="result-main">
+              <div class="k">Fair fee for one sponsored post</div>
+              <div class="v" id="spMid">$1,430<small>USD</small></div>
+              <div class="s" id="spRange">Range $990 – $1,980 · median estimate</div>
+              <div class="bar" style="margin-top:12px"><span id="spBar" style="width:62%"></span></div>
+              <div class="tiny" id="spBarLabels" style="display:flex;justify-content:space-between">low · quoted · high</div>
+            </div>
+
+            <div class="kv">
+              <div class="box"><div class="k">CPM the brand is paying</div><div class="v" id="spCpm">$27.50</div></div>
+              <div class="box"><div class="k">Per 1,000 followers</div><div class="v" id="spPer1k">$5.72</div></div>
+              <div class="box"><div class="k">Engagement adjustment</div><div class="v" id="spEngAdj">1.00×</div></div>
+              <div class="box"><div class="k">Add-on uplift</div><div class="v" id="spAddOn">0%</div></div>
+            </div>
+
+            <div class="cur-grid" id="spCur" aria-label="Fee converted to five currencies"></div>
+
+            <div class="note" id="spNote"></div>
+
+            <div class="actions">
+              <button class="btn primary" id="spCopy" type="button">Copy rate card</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="note mint" style="margin-top:14px">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.6" stroke="#7cf5a8" stroke-width="1.3"/><path d="M8 7.2v4M8 4.9v.1" stroke="#7cf5a8" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <span><b>Read the range, not the middle.</b> In 2026 campaigns the middle half of TikTok deals landed between $2.04 and $27.15 CPM, Instagram $4.51–$59.61 and YouTube $27.08–$184.75. Niche, usage rights and how well the post lands move a quote more than follower count does.</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap ad-slot" aria-hidden="true"><!-- AdSense Slot: in-article, between the brand-deal calculator and the comparison --></div>
+
+  <!-- ============ 3. COMPARISON ============ -->
+  <section id="compare">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Calculator 3</span>
+        <h2>Same 1,000,000 views — what each platform pays</h2>
+        <p class="sub">A view is not a view. TikTok only pays for qualified views, Shorts pays from a shared pool, and Instagram pays almost nobody per view. Here is the honest side-by-side.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h3>Platform comparison</h3>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <select id="cmpCountry" aria-label="Audience country" style="width:auto;min-width:150px"></select>
+            <select id="cmpCur" aria-label="Display currency" style="width:auto;min-width:92px"></select>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="field" style="max-width:340px">
+            <label for="cmpViews">Views to compare</label>
+            <input class="big" id="cmpViews" type="text" inputmode="numeric" autocomplete="off" value="1,000,000">
+          </div>
+          <div class="cmp" id="cmpBars"></div>
+          <div class="table-wrap" style="margin-top:18px">
+            <table id="cmpTable">
+              <thead><tr><th>Platform</th><th>How it pays</th><th class="num">Revenue</th><th class="num">Effective RPM</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+          <p class="table-note" id="cmpNote"></p>
+        </div>
+      </div>
+
+      <div class="qa" style="margin-top:18px">
+        <h3>The short answer</h3>
+        <p>For the same 1M views with a US audience, TikTok Creator Rewards pays roughly <b>1.8×</b> what YouTube Shorts pays, and YouTube long-form pays roughly <b>14×</b> what Shorts pays. But reach is not equal either: Shorts delivers far more views per upload than long-form, and TikTok views only count when someone watches five seconds in the For You feed. The comparison below uses the same view count so you can see the rate difference — not a promise that you will get those views on each platform.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ QUICK ANSWER / TABLES ============ -->
+  <section id="rates">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">2026 rate card</span>
+        <h2>What each platform pays per 1,000 views</h2>
+        <p class="sub">Benchmarks from creator-side datasets and platform documents, rounded. Use them as a planning range, not a rate card the platform promised you.</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Platform</th><th>What actually pays</th><th class="num">Typical RPM (USD)</th><th>Who is eligible</th></tr>
+          </thead>
+          <tbody>
+            <tr class="hl">
+              <td><b>YouTube Shorts</b></td>
+              <td>45% of the revenue allocated to you from the Shorts Creator Pool</td>
+              <td class="num">$0.07–0.20<br><span class="tiny">US audience $0.33</span></td>
+              <td>YPP: 1,000 subs + 10M Shorts views in 90 days (or 4,000 watch hours)</td>
+            </tr>
+            <tr>
+              <td><b>TikTok Creator Rewards</b></td>
+              <td>Rewards per qualified view on videos 1 minute or longer</td>
+              <td class="num">$0.40–1.00<br><span class="tiny">US audience ~$0.85</span></td>
+              <td>18+ (19 in Korea), 10K followers, 100K views/30 days, 1 of 8 countries</td>
+            </tr>
+            <tr>
+              <td><b>Instagram Reels</b></td>
+              <td>Invite-only bonuses; no open per-view ad share</td>
+              <td class="num">$0.01–0.16<br><span class="tiny">invited creators only</span></td>
+              <td>Invitation required; Reels bonus asks 5M views in 3 months, JP/KR/US</td>
+            </tr>
+            <tr>
+              <td><b>YouTube long-form</b></td>
+              <td>55% of net ad revenue on the Watch Page</td>
+              <td class="num">$1.00–5.50<br><span class="tiny">US audience $4–8</span></td>
+              <td>Same YPP thresholds as Shorts</td>
+            </tr>
+            <tr>
+              <td><b>Sponsored post</b></td>
+              <td>A brand fee, priced off your average views and engagement</td>
+              <td class="num">$6.73–74.24<br><span class="tiny">median CPM by platform</span></td>
+              <td>No platform threshold — you negotiate</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">RPM = what the creator keeps per 1,000 views, after the platform's share. Figures are 2026 medians and ranges from the sources on <a href="about.html">About &amp; sources</a>.</p>
+    </div>
+  </section>
+
+  <section class="tight">
+    <div class="wrap">
+      <h2 style="margin-bottom:14px">1M views by audience country</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Audience</th><th class="num">Shorts</th><th class="num">TikTok qualified</th><th class="num">YouTube long-form</th></tr></thead>
+          <tbody>
+            <tr class="hl"><td>United States</td><td class="num">$330</td><td class="num">$595</td><td class="num">$4,500</td></tr>
+            <tr><td>United Kingdom</td><td class="num">$170</td><td class="num">$490</td><td class="num">$3,500</td></tr>
+            <tr><td>Canada</td><td class="num">$170</td><td class="num">—</td><td class="num">$4,300</td></tr>
+            <tr><td>Australia</td><td class="num">$190</td><td class="num">—</td><td class="num">$5,500</td></tr>
+            <tr><td>Germany</td><td class="num">$160</td><td class="num">$434</td><td class="num">$3,400</td></tr>
+            <tr><td>Japan</td><td class="num">$140</td><td class="num">$385</td><td class="num">$2,200</td></tr>
+            <tr><td>South Korea</td><td class="num">$190</td><td class="num">$364</td><td class="num">$2,000</td></tr>
+            <tr><td>India</td><td class="num">$20</td><td class="num">—</td><td class="num">$350</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">General-interest niche, 1M raw views, USD. TikTok column assumes a 70% qualified-view rate. TikTok Creator Rewards runs only in the US, UK, Germany, France, Japan, South Korea, Brazil and Mexico; a dash means the program is not open for that audience country.</p>
+    </div>
+  </section>
+
+  <!-- ============ METHOD ============ -->
+  <section id="sources">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Method</span>
+        <h2>Where the numbers come from</h2>
+        <p class="sub">No platform publishes an RPM table. What they publish is the revenue split, the eligibility rules and the definition of a paid view. Everything else is measured data from creators, and it is labelled as such.</p>
+      </div>
+
+      <div class="split">
+        <div class="prose" style="max-width:none">
+          <h3>Published by the platforms</h3>
+          <ul>
+            <li><b>YouTube pays 45%</b> of the revenue allocated to a creator from the Shorts Creator Pool, and 55% of net Watch Page ad revenue on long-form. Music licensed in a Short takes half (one track) or two thirds (two tracks) of that revenue before the pool.</li>
+            <li><b>TikTok pays no fixed rate.</b> Creator Rewards is calculated per 1,000 qualified views from view country, watch time, completion, search value, engagement and ad value. A view qualifies at 5 seconds in the For You feed, and a video starts earning at 1,000 qualified views.</li>
+            <li><b>Instagram publishes no per-view rate.</b> Bonuses are an invite-only test in Japan, South Korea and the US; invited creators see an "Average RPM" in their dashboard, and Meta gives no value for it.</li>
+          </ul>
+
+          <h3>Measured by creator datasets</h3>
+          <ul>
+            <li><b>Shorts RPM</b> — AIR Media-Tech, 274 channels and 3,044 channel-months through the YouTube Analytics API (2026): US $0.33, UK $0.17, KR $0.19, JP $0.14, DE $0.16, and $0.07–0.20 across most niches.</li>
+            <li><b>TikTok RPM</b> — creator-reported payouts compiled in 2026: $0.40–1.00 per 1,000 qualified views, US ≈$0.85, UK ≈$0.70, DE ≈$0.62, JP ≈$0.55, KR ≈$0.52.</li>
+            <li><b>Brand deals</b> — Kolect's agreed-fee database (Aug 2025–Oct 2026) and Bioby's published collaborations (Nov 2025–Oct 2026): median realized CPM $6.73 TikTok, $17.96 Instagram, $74.24 YouTube.</li>
+            <li><b>Engagement</b> — Socialinsider (2026): TikTok 2.60% of followers, Reels 0.45%, Shorts 0.30%; per-view engagement from Kolect's creator index (TikTok 7.6%, Instagram 2.9%).</li>
+          </ul>
+
+          <h3>What the calculator does with them</h3>
+          <p>For Shorts, TikTok and long-form, the country baseline is multiplied by a niche factor from the 2026 niche ranking (finance highest, gaming and comedy lowest). For brand deals, the fee is <span class="mono">average views ÷ 1,000 × CPM band</span>, adjusted up or down for engagement against the platform benchmark and for the add-ons you tick, with a floor for production time. Currency conversion uses ECB reference rates, refreshed from the Frankfurter API when you load the page.</p>
+          <p class="small">These are estimates. A creator with an unusually loyal audience, a hard-to-reach niche or a strong pitch can beat the top of every range here — and an account with bought followers can miss the bottom. Nothing on this page is financial advice.</p>
+        </div>
+
+        <div>
+          <div class="card pad" style="margin-bottom:14px">
+            <h3 style="margin-bottom:10px">Source list</h3>
+            <ul class="sources">
+              <li><span class="n">1</span><a href="https://support.google.com/youtube/answer/72902?hl=en" target="_blank" rel="nofollow noopener">YouTube Help — partner earnings &amp; revenue shares (45% Shorts, 55% Watch Page)</a></li>
+              <li><span class="n">2</span><a href="https://air.io/en/monetization/what-rpm-can-you-expect-from-shorts-in-2026" target="_blank" rel="nofollow noopener">AIR Media-Tech — Shorts RPM in 2026 by country and niche</a></li>
+              <li><span class="n">3</span><a href="https://air.io/en/air-data-findings/youtube-shorts-rpm-vs-long-form-how-much-do-shorts-earn-in-2026" target="_blank" rel="nofollow noopener">AIR Media-Tech — Shorts RPM vs long-form, 274 channels</a></li>
+              <li><span class="n">4</span><a href="https://www.shortsync.app/resources/tiktok-creator-rewards-program-2026" target="_blank" rel="nofollow noopener">ShortSync — Creator Rewards 2026, checked against TikTok's terms</a></li>
+              <li><span class="n">5</span><a href="https://uplonic.com/blog/tiktok-creator-rewards-how-much-it-pays" target="_blank" rel="nofollow noopener">Uplonic — Creator Rewards RPM by country (Sept 2026)</a></li>
+              <li><span class="n">6</span><a href="https://www.usekineo.com/how-much-do-instagram-reels-pay" target="_blank" rel="nofollow noopener">Kineo — what Instagram Reels pay per 1,000 views (Nov 2026)</a></li>
+              <li><span class="n">7</span><a href="https://www.kolect.ai/reports/influencer-cpm-benchmarks-2026" target="_blank" rel="nofollow noopener">Kolect — influencer CPM benchmarks 2026</a></li>
+              <li><span class="n">8</span><a href="https://www.bioby.ai/reports/influencer-marketing-benchmarks" target="_blank" rel="nofollow noopener">Bioby — influencer marketing benchmarks (2026)</a></li>
+              <li><span class="n">9</span><a href="https://www.socialinsider.io/blog/tiktok-vs-reels-vs-shorts/" target="_blank" rel="nofollow noopener">Socialinsider — TikTok vs Reels vs Shorts engagement (Dec 2026)</a></li>
+              <li><span class="n">10</span><a href="https://dynamoi.com/data/youtube-adsense-rpm" target="_blank" rel="nofollow noopener">Dynamoi — YouTube RPM by country, 86 markets (Nov 2026)</a></li>
+            </ul>
+          </div>
+          <div class="note warn">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2l6 11H2L8 2z" stroke="#ffc46b" stroke-width="1.3" stroke-linejoin="round"/><path d="M8 6.5v3M8 11.3v.1" stroke="#ffc46b" stroke-width="1.4" stroke-linecap="round"/></svg>
+            <span><b>TikTok payouts are confidential.</b> Its US terms make a creator's own metrics and rewards confidential, which is why every TikTok RPM is a creator-reported estimate. Treat the slider as a planning tool, not a rate TikTok owes you.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>Creator payout questions, answered</h2>
+      </div>
+
+      <details class="faq" open>
+        <summary>How much does YouTube Shorts pay per 1,000 views in 2026?</summary>
+        <div class="a"><p>Most niches earn <b>$0.07 to $0.20 per 1,000 Shorts views</b>. With a US-heavy audience the median is about <b>$0.33</b>; with a mixed global audience it is closer to $0.15–$0.25. Music channels are the exception and can reach $0.97–$1.48 because Content ID revenue flows into the Shorts pool.</p><p>That is roughly 3–14% of what the same channel earns per 1,000 long-form views.</p></div>
+      </details>
+
+      <details class="faq">
+        <summary>How much does TikTok pay per 1,000 views?</summary>
+        <div class="a"><p>Creator Rewards pays about <b>$0.40 to $1.00 per 1,000 qualified views</b> in 2026, with US audiences around $0.85, the UK $0.70, Germany $0.62, Japan $0.55 and South Korea $0.52. TikTok publishes no rate — these are creator-reported payouts, and its terms keep a creator's own RPM confidential.</p><p>Two rules cut the number: only videos of at least one minute earn, and only "qualified" views count (5 seconds or more, in the For You feed, one per account).</p></div>
+      </details>
+
+      <details class="faq">
+        <summary>Does Instagram pay for Reels views?</summary>
+        <div class="a"><p>Not openly. Instagram has no per-view ad revenue share. Its bonus program is an <b>invitation-only test</b> for creators in Japan, South Korea and the United States; the Reels bonus asks for at least 5 million views across the previous three months, and invited creators reported RPMs of roughly 14–16 cents in 2024 tests. Other reports range from $0.01 to $0.16.</p><p>For most creators the money on Reels comes from brand deals, gifts (one Star = $0.01), subscriptions and affiliate links — not views.</p></div>
+      </details>
+
+      <details class="faq">
+        <summary>How much should I charge for a sponsored post?</summary>
+        <div class="a"><p>Price the <b>views the post will get</b>, not the follower count. In 2026 deals the median brand fee per 1,000 average views was about $5–10 for TikTok, $9–17 for Instagram and $31–47 for YouTube, depending on tier. A 50K-follower account averaging 15K views is therefore looking at roughly $75–$250 for a TikTok post before add-ons.</p><p>Usage rights (+25%), category exclusivity (+30%), whitelisting (+20%) and rush delivery (+15%) are separate line items. Quote the package, not a single number.</p></div>
+      </details>
+
+      <details class="faq">
+        <summary>What is a good CPM for a brand deal?</summary>
+        <div class="a"><p>Across 2026 collaborations the middle half of realized CPMs ran <b>$2.04–$27.15 on TikTok</b>, <b>$4.51–$59.61 on Instagram</b> and <b>$27.08–$184.75 on YouTube</b>. YouTube is expensive per view because videos keep collecting views for months; TikTok is cheap per view because reach is easy.</p><p>If a brand offers you a CPM of $1 on TikTok, you are being underpaid by an order of magnitude — unless the deal includes a licensing package that pays separately.</p></div>
+      </details>
+
+      <details class="faq">
+        <summary>Why is my RPM lower than the number in the calculator?</summary>
+        <div class="a"><p>RPM is an average across every view, including views where no ad ran. It falls when your audience is in a low-CPM country, when viewers skip early, when a Short uses licensed music (half to two thirds of the revenue goes to licensing first), or when the content is seasonal and you are outside Q4.</p><p>Short-form RPM also lags the ad market by a month or two: Shorts pools settle after month-end, so a strong December shows up in January.</p></div>
+      </details>
+
+      <details class="faq">
+        <summary>Do I need 1,000 subscribers to earn from Shorts?</summary>
+        <div class="a"><p>You need to be in the YouTube Partner Program: <b>1,000 subscribers plus either 10 million public Shorts views in 90 days or 4,000 public watch hours in 12 months</b>, and you must accept the Shorts Monetization Module to earn from the Shorts feed.</p><p>Shorts views count toward the 10 million threshold; long-form watch time counts toward the other. You only need one of them.</p></div>
+      </details>
+
+      <details class="faq">
+        <summary>How many views do I need to make $1,000 a month?</summary>
+        <div class="a"><p>At a US-audience Shorts RPM of $0.33 you need about <b>3 million views</b> a month. At TikTok's $0.85 per qualified view (70% pass rate) it is about <b>1.7 million raw views</b>. On long-form at a $4.50 RPM it is about <b>222,000 views</b>. On Instagram Reels, without a bonus invite, no number of views gets you there from ad revenue alone.</p><p>The calculator above will run any of these in your own currency.</p></div>
+      </details>
+
+      <details class="faq">
+        <summary>How are the currency conversions calculated?</summary>
+        <div class="a"><p>Every figure is computed in USD first, then converted with ECB reference rates pulled from the Frankfurter API when the page loads. If the request fails, the built-in rates from 9 December 2026 are used and the page says so. KRW and JPY are shown without decimals; USD, EUR and GBP show cents below $10.</p></div>
+      </details>
+
+      <details class="faq">
+        <summary>Does using popular music in a Short reduce my earnings?</summary>
+        <div class="a"><p>Yes, indirectly. When a Short uses one licensed track, half of the revenue tied to its engaged views goes to the Creator Pool and half covers music licensing; with two tracks only one third reaches the pool. You still receive 45% of what is allocated to you — but the pool you are allocated from is smaller.</p><p>Content ID claims on music can also redirect revenue entirely, which is why "no music" Shorts often show the cleanest RPM.</p></div>
+      </details>
+
+      <details class="faq">
+        <summary>Shorts or long-form — which should I make?</summary>
+        <div class="a"><p>Long-form pays roughly <b>10–30× more per view</b>, but Shorts produce far more views per hour of work and feed subscribers into long-form. The usual pattern that works: Shorts for discovery, long-form for revenue, brand deals for the income that actually pays rent.</p><p>If you only have time for one format and no audience yet, Shorts grows faster; if you already have 10K+ subscribers, one long-form video a week will usually out-earn a month of Shorts.</p></div>
+      </details>
+
+      <details class="faq">
+        <summary>How current are these numbers, and will you update them?</summary>
+        <div class="a"><p>All rates were checked on <b>10 December 2026</b> against the platform documents and creator datasets listed above. Rate tables on this site carry the check date, and the calculator's FX rates refresh automatically. When YouTube, TikTok or Meta change a payout rule, the affected page is revised and the date changes with it.</p></div>
+      </details>
+    </div>
+  </section>
+
+  <div class="wrap ad-slot" aria-hidden="true"><!-- AdSense Slot: footer leaderboard above the site footer --></div>
+
+  <section class="tight">
+    <div class="wrap">
+      <h2 style="margin-bottom:14px">Single-platform calculators</h2>
+      <div class="cards-3">
+        <a class="link-card" href="youtube-shorts-money-calculator.html">
+          <div class="t">YouTube Shorts money calculator</div>
+          <div class="d">Shorts RPM by country, the 45% pool math, and how music licensing changes the payout.</div>
+          <span class="arrow">Open →</span>
+        </a>
+        <a class="link-card" href="tiktok-money-calculator.html">
+          <div class="t">TikTok Creator Rewards calculator</div>
+          <div class="d">Qualified views, the 1-minute rule, country RPMs and the eligibility checklist.</div>
+          <span class="arrow">Open →</span>
+        </a>
+        <a class="link-card" href="influencer-sponsorship-rate-calculator.html">
+          <div class="t">Influencer sponsorship rate calculator</div>
+          <div class="d">Rate cards by tier and platform, CPM math brands use, and what to add on top.</div>
+          <span class="arrow">Open →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div>
+      <h4>CreatorCalc</h4>
+      <p>Free calculators for short-form creators: what platforms pay per 1,000 views, and what a brand should pay for a post. Everything runs in your browser — nothing you type is sent anywhere or stored.</p>
+      <p style="margin-top:10px">Not affiliated with, endorsed by, or sponsored by YouTube, Google, TikTok, ByteDance or Meta.</p>
+    </div>
+    <div>
+      <h4>Calculators</h4>
+      <ul class="foot-nav">
+        <li><a href="./">Revenue &amp; sponsorship calculator</a></li>
+        <li><a href="youtube-shorts-money-calculator.html">YouTube Shorts calculator</a></li>
+        <li><a href="tiktok-money-calculator.html">TikTok Creator Rewards</a></li>
+        <li><a href="influencer-sponsorship-rate-calculator.html">Sponsorship rate calculator</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <ul class="foot-nav">
+        <li><a href="about.html">About &amp; sources</a></li>
+        <li><a href="privacy.html">Privacy policy</a></li>
+        <li><a href="#rates">2026 rate card</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 CreatorCalc · Rates verified 10 December 2026</span>
+    <span><a href="about.html">About</a> · <a href="privacy.html">Privacy</a></span>
+  </div>
+</footer>
+
+<script src="assets/calc.js" defer></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var CRC = window.CRC;
+  var $ = function (id) { return document.getElementById(id); };
+
+  /* ---------- shared option lists ---------- */
+  CRC.fillSelect($("revCountry"), CRC.countries, "id", "name");
+  CRC.fillSelect($("revNiche"), CRC.niches, "id", "name");
+  CRC.fillSelect($("spNiche"), CRC.niches, "id", "name");
+  CRC.fillSelect($("cmpCountry"), CRC.countries, "id", "name");
+  CRC.fillSelect($("cmpCur"), CRC.CURRENCIES.map(function (c) { return { id: c, name: c }; }), "id", "name");
+  $("revCountry").value = "us";
+  $("cmpCountry").value = "us";
+
+  /* ---------- 1. revenue ---------- */
+  var platform = "shorts";
+  var rpmTouched = false;
+  var RANGE = {
+    shorts: { min: 0.005, max: 1.50, step: 0.01 },
+    tiktok: { min: 0.10, max: 2.00, step: 0.01 },
+    reels: { min: 0.005, max: 0.50, step: 0.005 }
+  };
+  var PLAT_LABEL = { shorts: "YouTube Shorts", tiktok: "TikTok Creator Rewards", reels: "Instagram Reels" };
+
+  function suggestedRpm() {
+    var r = CRC.revenue({
+      platform: platform,
+      country: $("revCountry").value,
+      niche: $("revNiche").value,
+      views: 1000
+    });
+    return r.rpm;
+  }
+
+  function setRpmRange(rpm) {
+    var r = RANGE[platform];
+    var el = $("revRpm");
+    el.min = r.min; el.max = r.max; el.step = r.step;
+    el.value = Math.min(r.max, Math.max(r.min, rpm));
+  }
+
+  function renderRevenue() {
+    var views = CRC.parseInt($("revViews").value);
+    var rpm = parseFloat($("revRpm").value);
+    var res = CRC.revenue({ platform: platform, country: $("revCountry").value, niche: $("revNiche").value, views: views });
+    var billed = platform === "tiktok" ? views * CRC.TIKTOK_QUALIFIED : views;
+    var monthly = (billed / 1000) * rpm;
+
+    $("revMain").innerHTML = CRC.money(monthly, "USD") + "<small>USD</small>";
+    $("revMainSub").textContent = CRC.num(billed) + (platform === "tiktok" ? " qualified views × " : " views × ") +
+      CRC.money(rpm, "USD", 3) + " RPM";
+    $("revYear").textContent = CRC.money(monthly * 12, "USD");
+    $("revDay").textContent = CRC.money(monthly / 30.4, "USD");
+    $("revPer1k").textContent = CRC.money(rpm, "USD", 2);
+    $("revPerView").textContent = CRC.money(rpm / 1000, "USD", rpm < 0.1 ? 6 : 5);
+    $("revRpmVal").textContent = CRC.money(rpm, "USD", rpm < 0.1 ? 3 : 2);
+    CRC.currencyCells($("revCur"), monthly);
+    $("revFx").textContent = CRC.fxNote();
+
+    var note = $("revNote");
+    if (platform === "tiktok") {
+      note.className = "note" + (res.available ? "" : " bad");
+      note.innerHTML = res.available
+        ? "<span><b>Only 1 minute+ videos earn, and only qualified views count.</b> We assume 70% of your views qualify (5s+, For You feed, one per account). The RPM slider is per <i>qualified</i> view, so 1M raw views bill as " + CRC.num(billed) + ".</span>"
+        : "<span><b>TikTok Creator Rewards is not open for this audience country.</b> It runs in the US, UK, Germany, France, Japan, South Korea, Brazil and Mexico. The figure uses a $0.65 global estimate — a rough planning number at best.</span>";
+    } else if (platform === "reels") {
+      note.className = "note warn";
+      note.innerHTML = "<span><b>There is no open Reels ad share.</b> Instagram pays view-based bonuses only to invited creators in Japan, South Korea and the US (5M views in 3 months to be considered), at reported RPMs of $0.01–0.16. Everything else — brand deals, gifts, subscriptions — is outside this number.</span>";
+    } else {
+      note.className = "note";
+      note.innerHTML = "<span><b>Shorts money comes from a pool, not from your video's ads.</b> Shorts Feed ad revenue is pooled by country and split by engaged views; you keep 45% of what is allocated to you. Licensed music takes half (one track) or two thirds (two tracks) of that revenue before the pool.</span>";
+    }
+  }
+
+  function syncRpmToSuggested(force) {
+    if (!force && rpmTouched) return;
+    var r = suggestedRpm();
+    setRpmRange(r);
+    rpmTouched = false;
+    $("revRpmHint").textContent = "suggested: " + CRC.money(r, "USD", 3);
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll(".tab[data-platform]"), function (tab) {
+    tab.addEventListener("click", function () {
+      Array.prototype.forEach.call(document.querySelectorAll(".tab[data-platform]"), function (t) {
+        t.setAttribute("aria-selected", t === tab ? "true" : "false");
+      });
+      platform = tab.getAttribute("data-platform");
+      rpmTouched = false;
+      $("revPill").textContent = PLAT_LABEL[platform];
+      $("revPill").className = "pill " + (platform === "tiktok" ? "violet" : platform === "reels" ? "amber" : "");
+      $("revViewsHint").textContent = platform === "tiktok"
+        ? "TikTok counts only qualified views (5s+ in the For You feed) — the calculator applies a 70% pass rate."
+        : "Total monthly views across all videos, not the average per video.";
+      syncRpmToSuggested(true);
+      renderRevenue();
+    });
+  });
+
+  $("revCountry").addEventListener("change", function () { syncRpmToSuggested(true); renderRevenue(); });
+  $("revNiche").addEventListener("change", function () { syncRpmToSuggested(true); renderRevenue(); });
+  $("revRpm").addEventListener("input", function () { rpmTouched = true; renderRevenue(); });
+  $("revReset").addEventListener("click", function () { syncRpmToSuggested(true); renderRevenue(); });
+  $("revViews").addEventListener("input", renderRevenue);
+  $("revViews").addEventListener("change", function () {
+    this.value = CRC.parseInt(this.value).toLocaleString("en-US");
+    renderRevenue();
+  });
+  Array.prototype.forEach.call(document.querySelectorAll("#revChips .chip"), function (chip) {
+    chip.addEventListener("click", function () {
+      Array.prototype.forEach.call(document.querySelectorAll("#revChips .chip"), function (c) { c.classList.remove("on"); });
+      chip.classList.add("on");
+      $("revViews").value = CRC.parseInt(chip.getAttribute("data-views")).toLocaleString("en-US");
+      renderRevenue();
+    });
+  });
+  $("revCopy").addEventListener("click", function () {
+    var views = CRC.parseInt($("revViews").value);
+    var rpm = parseFloat($("revRpm").value);
+    var res = CRC.revenue({ platform: platform, country: $("revCountry").value, niche: $("revNiche").value, views: views });
+    var txt = PLAT_LABEL[platform] + " revenue estimate\n" +
+      res.country.name + " audience · " + res.niche.name + " niche · " + CRC.num(views) + " views/month\n" +
+      "RPM " + CRC.money(rpm, "USD", 3) + " → " + CRC.money(res.monthly, "USD") + "/month, " + CRC.money(res.monthly * 12, "USD") + "/year\n" +
+      CRC.CURRENCIES.slice(1).map(function (c) { return c + " " + CRC.money(res.monthly, c); }).join(" · ") + "\n" +
+      "creatorcalc · " + CRC.fxNote();
+    CRC.copy(txt, this);
+  });
+
+  /* ---------- 2. sponsorship ---------- */
+  var viewsEdited = false;
+
+  function renderSponsor() {
+    var sp = CRC.sponsor({
+      platform: $("spPlatform").value,
+      followers: CRC.parseInt($("spFollowers").value),
+      views: CRC.parseInt($("spViews").value),
+      engagement: parseFloat(String($("spEng").value).replace(",", ".")),
+      niche: $("spNiche").value,
+      addons: {
+        usage: $("addUsage").checked,
+        exclusive: $("addExclusive").checked,
+        whitelist: $("addWhitelist").checked,
+        rush: $("addRush").checked
+      }
+    });
+
+    $("spTierPill").textContent = sp.tier.label + " · " + sp.tier.range;
+    $("spMid").innerHTML = CRC.money(sp.mid, "USD") + "<small>USD</small>";
+    $("spRange").textContent = "Range " + CRC.money(sp.low, "USD") + " – " + CRC.money(sp.high, "USD") + " · median estimate";
+    $("spCpm").textContent = CRC.money(sp.realizedCPM, "USD", 0);
+    $("spPer1k").textContent = CRC.money(sp.perFollower * 1000, "USD", 0);
+    $("spEngAdj").textContent = sp.engFactor.toFixed(2) + "×";
+    $("spAddOn").textContent = sp.addOn ? "+" + Math.round(sp.addOn * 100) + "%" : "0%";
+    CRC.currencyCells($("spCur"), sp.mid);
+
+    var pos = sp.high > sp.low ? ((sp.mid - sp.low) / (sp.high - sp.low)) * 100 : 50;
+    $("spBar").style.width = Math.max(6, Math.min(100, 20 + pos * 0.8)) + "%";
+
+    var note = $("spNote");
+    if (sp.views === 0) {
+      note.className = "note warn";
+      note.innerHTML = "<span>Enter the views a sponsored post actually gets. Follower count alone overstates reach by about 4× — the median sponsored post reaches roughly 26% of a creator's followers in its first month.</span>";
+    } else if (sp.realizedCPM > sp.benchmarkCPM * 3) {
+      note.className = "note warn";
+      note.innerHTML = "<span><b>That CPM is far above the 2026 median of " + CRC.money(sp.benchmarkCPM, "USD", 0) + " for " + CRC.platformMeta[sp.platform].name + ".</b> Either the account has exceptional engagement, or the quoted views are much lower than the follower count implies. Brands will compare the fee with what similar views cost elsewhere.</span>";
+    } else if (sp.realizedCPM < sp.benchmarkCPM * 0.4) {
+      note.className = "note mint";
+      note.innerHTML = "<span><b>You are pricing below the market.</b> The 2026 median for " + CRC.platformMeta[sp.platform].name + " is " + CRC.money(sp.benchmarkCPM, "USD", 0) + " CPM; your effective CPM is " + CRC.money(sp.realizedCPM, "USD", 0) + ". Raise the fee or add deliverables before you sign.</span>";
+    } else {
+      note.className = "note";
+      note.innerHTML = "<span><b>This is a starting quote, not a ceiling.</b> The 2026 median realized CPM for " + CRC.platformMeta[sp.platform].name + " is " + CRC.money(sp.benchmarkCPM, "USD", 0) + ". Quote 10–20% above your target so the negotiation has room, and put usage rights on a separate line.</span>";
+    }
+  }
+
+  function syncViews(followers) {
+    var v = CRC.suggestViews($("spPlatform").value, followers);
+    $("spViews").value = v.toLocaleString("en-US");
+    $("spViewsHint").textContent = "typical: " + CRC.num(v);
+  }
+
+  $("spPlatform").addEventListener("change", function () {
+    if (!viewsEdited) syncViews(CRC.parseInt($("spFollowers").value));
+    var bench = CRC.platformMeta[this.value].engBench;
+    $("spEng").value = bench;
+    $("spEngHint").textContent = "Likes + comments + shares ÷ views. Benchmark: Reels 2.9%, TikTok 7.6%, YouTube 3.7%.";
+    renderSponsor();
+  });
+  $("spFollowers").addEventListener("input", function () {
+    if (!viewsEdited) syncViews(CRC.parseInt(this.value));
+    renderSponsor();
+  });
+  $("spFollowers").addEventListener("change", function () {
+    this.value = CRC.parseInt(this.value).toLocaleString("en-US");
+    renderSponsor();
+  });
+  $("spViews").addEventListener("input", function () { viewsEdited = true; renderSponsor(); });
+  $("spViews").addEventListener("change", function () {
+    this.value = CRC.parseInt(this.value).toLocaleString("en-US");
+    renderSponsor();
+  });
+  ["spEng", "spNiche", "addUsage", "addExclusive", "addWhitelist", "addRush"].forEach(function (id) {
+    $(id).addEventListener("input", renderSponsor);
+    $(id).addEventListener("change", renderSponsor);
+  });
+  $("spCopy").addEventListener("click", function () {
+    var sp = CRC.sponsor({
+      platform: $("spPlatform").value,
+      followers: CRC.parseInt($("spFollowers").value),
+      views: CRC.parseInt($("spViews").value),
+      engagement: parseFloat(String($("spEng").value).replace(",", ".")),
+      niche: $("spNiche").value,
+      addons: { usage: $("addUsage").checked, exclusive: $("addExclusive").checked, whitelist: $("addWhitelist").checked, rush: $("addRush").checked }
+    });
+    var txt = "Sponsored post rate card\n" + CRC.platformMeta[sp.platform].name + " · " + sp.tier.label + " (" + CRC.num(sp.followers) + " followers, " + CRC.num(sp.views) + " avg views)\n" +
+      "Fee: " + CRC.money(sp.low, "USD") + " – " + CRC.money(sp.high, "USD") + " (recommended " + CRC.money(sp.mid, "USD") + ")\n" +
+      "Effective CPM " + CRC.money(sp.realizedCPM, "USD", 0) + " · " + CRC.money(sp.perFollower * 1000, "USD", 0) + " per 1,000 followers\n" +
+      (sp.addOn ? "Includes add-ons: +" + Math.round(sp.addOn * 100) + "%\n" : "") + "creatorcalc";
+    CRC.copy(txt, this);
+  });
+
+  /* ---------- 3. comparison ---------- */
+  function renderCompare() {
+    var views = CRC.parseInt($("cmpViews").value) || 1000000;
+    var country = $("cmpCountry").value;
+    var cur = $("cmpCur").value;
+    var rows = CRC.compare({ views: views, country: country, niche: "general" });
+    rows.sort(function (a, b) { return b.value - a.value; });
+    var max = rows[0].value || 1;
+    $("cmpBars").innerHTML = rows.map(function (r) {
+      var pct = Math.max(1.5, (r.value / max) * 100);
+      return '<div class="cmp-row ' + (r.key === "tiktok" ? "violet" : r.key === "reels" ? "amber" : r.key === "longform" ? "blue" : "") + '">' +
+        '<div class="name">' + r.name + '</div>' +
+        '<div class="track"><div class="fill" style="width:' + pct + '%"></div></div>' +
+        '<div class="usd">' + CRC.money(r.value, cur) + "</div></div>";
+    }).join("");
+
+    var body = rows.map(function (r) {
+      return "<tr" + (r.key === "shorts" ? ' class="hl"' : "") + "><td><b>" + r.name + "</b><br><span class='tiny'>" + r.sub + "</span></td>" +
+        "<td>" + (r.key === "reels" ? "Invite-only bonus, not an ad share" : r.key === "tiktok" ? "Qualified views on 1 min+ videos" : "Ad revenue share") + "</td>" +
+        '<td class="num">' + CRC.money(r.value, cur) + "</td>" +
+        '<td class="num">' + CRC.money((r.value / views) * 1000, cur, 2) + "</td></tr>";
+    }).join("");
+    $("cmpTable").querySelector("tbody").innerHTML = body;
+    $("cmpNote").textContent = "Same " + CRC.num(views) + " views, " + CRC.country(country).name + " audience, general niche. Currency " + cur + ". " + CRC.fxNote();
+  }
+
+  $("cmpViews").addEventListener("input", renderCompare);
+  $("cmpViews").addEventListener("change", function () { this.value = CRC.parseInt(this.value).toLocaleString("en-US"); renderCompare(); });
+  $("cmpCountry").addEventListener("change", renderCompare);
+  $("cmpCur").addEventListener("change", renderCompare);
+
+  /* ---------- init ---------- */
+  syncRpmToSuggested(true);
+  renderRevenue();
+  syncViews(250000);
+  renderSponsor();
+  renderCompare();
+  CRC.initFX(function () {
+    renderRevenue();
+    renderSponsor();
+    renderCompare();
+  });
+});
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://happytime1991.github.io/creator-revenue-calculator/#app",
+      "name": "Creator Revenue & Sponsorship Calculator",
+      "url": "https://happytime1991.github.io/creator-revenue-calculator/",
+      "description": "Free 2026 calculator that estimates YouTube Shorts, TikTok Creator Rewards and Instagram Reels revenue per 1,000 views, prices a sponsored post from followers, average views and engagement, and compares the same view count across platforms in USD, KRW, EUR, GBP and JPY.",
+      "applicationCategory": "FinanceApplication",
+      "applicationSubCategory": "Creator earnings calculator",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "isAccessibleForFree": true,
+      "inLanguage": "en",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "featureList": [
+        "YouTube Shorts, TikTok and Instagram Reels revenue per 1,000 views",
+        "RPM by audience country and niche with a manual override slider",
+        "Sponsorship rate range from followers, average views and engagement",
+        "1M views comparison across Shorts, TikTok, Reels and YouTube long-form",
+        "USD, KRW, EUR, GBP and JPY conversion at ECB reference rates"
+      ],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://happytime1991.github.io/creator-revenue-calculator/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does YouTube Shorts pay per 1,000 views in 2026?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Most niches earn $0.07 to $0.20 per 1,000 Shorts views. With a US-heavy audience the median is about $0.33; with a mixed global audience it is closer to $0.15-$0.25. Music channels are the exception and can reach $0.97-$1.48 because Content ID revenue flows into the Shorts pool. That is roughly 3-14% of what the same channel earns per 1,000 long-form views." }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does TikTok pay per 1,000 views?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Creator Rewards pays about $0.40 to $1.00 per 1,000 qualified views in 2026, with US audiences around $0.85, the UK $0.70, Germany $0.62, Japan $0.55 and South Korea $0.52. TikTok publishes no rate. Only videos of at least one minute earn, and only qualified views count: 5 seconds or more, in the For You feed, one per account." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Instagram pay for Reels views?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Not openly. Instagram has no per-view ad revenue share. Its bonus program is an invitation-only test for creators in Japan, South Korea and the United States; the Reels bonus asks for at least 5 million views across the previous three months, and invited creators reported RPMs of roughly 14-16 cents in 2024 tests. For most creators the money on Reels comes from brand deals, gifts, subscriptions and affiliate links." }
+        },
+        {
+          "@type": "Question",
+          "name": "How much should I charge for a sponsored post?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Price the views the post will get, not the follower count. In 2026 deals the median brand fee per 1,000 average views was about $5-$10 for TikTok, $9-$17 for Instagram and $31-$47 for YouTube, depending on tier. Usage rights (+25%), category exclusivity (+30%), whitelisting (+20%) and rush delivery (+15%) are separate line items." }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a good CPM for a brand deal?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Across 2026 collaborations the middle half of realized CPMs ran $2.04-$27.15 on TikTok, $4.51-$59.61 on Instagram and $27.08-$184.75 on YouTube. YouTube is expensive per view because videos keep collecting views for months; TikTok is cheap per view because reach is easy." }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is my RPM lower than the number in the calculator?",
+          "acceptedAnswer": { "@type": "Answer", "text": "RPM is an average across every view, including views where no ad ran. It falls when your audience is in a low-CPM country, when viewers skip early, when a Short uses licensed music, or outside the fourth-quarter ad season. Short-form RPM also settles after month-end, so a strong December shows up in January." }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need 1,000 subscribers to earn from Shorts?",
+          "acceptedAnswer": { "@type": "Answer", "text": "You need to be in the YouTube Partner Program: 1,000 subscribers plus either 10 million public Shorts views in 90 days or 4,000 public watch hours in 12 months, and you must accept the Shorts Monetization Module to earn from the Shorts feed." }
+        },
+        {
+          "@type": "Question",
+          "name": "How many views do I need to make $1,000 a month?",
+          "acceptedAnswer": { "@type": "Answer", "text": "At a US-audience Shorts RPM of $0.33 you need about 3 million views a month. At TikTok's $0.85 per qualified view with a 70% pass rate it is about 1.7 million raw views. On long-form at a $4.50 RPM it is about 222,000 views. On Instagram Reels, without a bonus invite, no number of views gets you there from ad revenue alone." }
+        },
+        {
+          "@type": "Question",
+          "name": "How are the currency conversions calculated?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Every figure is computed in USD first, then converted with ECB reference rates pulled from the Frankfurter API when the page loads. If the request fails, built-in rates from 9 December 2026 are used and the page says so. KRW and JPY are shown without decimals." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does using popular music in a Short reduce my earnings?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes, indirectly. When a Short uses one licensed track, half of the revenue tied to its engaged views goes to the Creator Pool and half covers music licensing; with two tracks only one third reaches the pool. You still receive 45% of what is allocated to you, but the pool you are allocated from is smaller." }
+        },
+        {
+          "@type": "Question",
+          "name": "Shorts or long-form — which should I make?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Long-form pays roughly 10-30 times more per view, but Shorts produce far more views per hour of work and feed subscribers into long-form. The usual pattern: Shorts for discovery, long-form for revenue, brand deals for the income that pays rent." }
+        },
+        {
+          "@type": "Question",
+          "name": "How current are these numbers, and will you update them?",
+          "acceptedAnswer": { "@type": "Answer", "text": "All rates were checked on 10 December 2026 against the platform documents and creator datasets listed on the site. The calculator's FX rates refresh automatically, and when YouTube, TikTok or Meta change a payout rule the affected page is revised with a new date." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Creator revenue calculator", "item": "https://happytime1991.github.io/creator-revenue-calculator/" }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>

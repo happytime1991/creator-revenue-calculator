@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TikTok Creator Rewards Calculator: Pay per 1K Views (2026)</title>
+<meta name="description" content="Estimate TikTok Creator Rewards income in 2026. Qualified-view RPM by country, the 1-minute rule, eligibility checks, and USD, KRW, EUR, GBP, JPY output.">
+<link rel="canonical" href="https://happytime1991.github.io/creator-revenue-calculator/tiktok-money-calculator.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#070a12">
+<meta name="author" content="CreatorCalc">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CreatorCalc">
+<meta property="og:title" content="TikTok Creator Rewards Calculator — 2026 Pay per 1K Views">
+<meta property="og:description" content="TikTok pays per qualified view on videos over a minute. See what your views are worth with US, UK, German, Japanese or Korean audiences.">
+<meta property="og:url" content="https://happytime1991.github.io/creator-revenue-calculator/tiktok-money-calculator.html">
+<meta property="og:image" content="https://happytime1991.github.io/creator-revenue-calculator/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="TikTok Creator Rewards Calculator — 2026 Pay per 1K Views">
+<meta name="twitter:description" content="US audience ≈ $0.85 per 1,000 qualified views. Enter your views and see the monthly figure in five currencies.">
+<meta name="twitter:image" content="https://happytime1991.github.io/creator-revenue-calculator/assets/og-image.png">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070a12'/%3E%3Cpath d='M32 15v34M18 25h20a7 7 0 0 1 0 14H18' stroke='%237cf5a8' stroke-width='6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#calc">Skip to the calculator</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="./" aria-label="CreatorCalc home">
+      <span class="brand-mark" aria-hidden="true">C</span><span class="brand-text">Creator<span>Calc</span></span>
+    </a>
+    <nav class="head-nav" aria-label="Sections">
+      <a href="./">Calculator</a>
+      <a href="youtube-shorts-money-calculator.html">Shorts</a>
+      <a href="tiktok-money-calculator.html" aria-current="page">TikTok</a>
+      <a href="influencer-sponsorship-rate-calculator.html">Sponsorship</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" style="padding-bottom:8px">
+    <div class="wrap">
+      <nav class="crumb" aria-label="Breadcrumb">
+        <a href="./">Home</a><span class="sep">/</span><span>TikTok Creator Rewards calculator</span>
+      </nav>
+      <span class="eyebrow">TikTok · Creator Rewards · 2026</span>
+      <h1>TikTok Creator Rewards calculator</h1>
+      <p class="lead">TikTok pays the most per view of any short-form platform — but only for videos of at least one minute, and only for views that qualify. This calculator separates the two so the estimate is not double-counted.</p>
+      <p class="hero-note">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1.5l2 4.1 4.5.6-3.3 3.2.8 4.5L8 11.8l-4 2.1.8-4.5L1.5 6.2 6 5.6 8 1.5z" stroke="#7cf5a8" stroke-width="1.3" stroke-linejoin="round"/></svg>
+        <span>Creator-reported 2026 range: <b>$0.40–1.00</b> per 1,000 qualified views. US ≈ $0.85. TikTok publishes no rate.</span>
+      </p>
+    </div>
+  </section>
+
+  <div class="wrap ad-slot" aria-hidden="true"><!-- AdSense Slot: leaderboard under the page title --></div>
+
+  <section id="calc" class="tight">
+    <div class="wrap">
+      <div class="card">
+        <div class="card-head">
+          <h2 style="font-size:18px">Views → Creator Rewards</h2>
+          <span class="pill violet">1 min+ · qualified views</span>
+        </div>
+        <div class="calc-grid">
+          <div class="calc-inputs">
+            <div class="two-col">
+              <div class="field">
+                <label for="tCountry">Viewer country</label>
+                <select id="tCountry"></select>
+              </div>
+              <div class="field">
+                <label for="tNiche">Niche</label>
+                <select id="tNiche"></select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="tViews">Monthly views <span class="hint">everything TikTok shows you</span></label>
+              <input class="big" id="tViews" type="text" inputmode="numeric" autocomplete="off" value="3,000,000">
+              <div class="chips" id="tChips">
+                <button class="chip" data-views="100000">100K</button>
+                <button class="chip" data-views="500000">500K</button>
+                <button class="chip on" data-views="3000000">3M</button>
+                <button class="chip" data-views="20000000">20M</button>
+              </div>
+            </div>
+            <div class="field">
+              <span class="label" id="tQrLabel">Qualified-view rate <span class="hint" id="tQrVal">70%</span></span>
+              <div class="range-row">
+                <input id="tQr" type="range" min="40" max="95" step="1" value="70" aria-labelledby="tQrLabel">
+                <output class="range-val" id="tQrOut" for="tQr">70%</output>
+              </div>
+              <p class="tiny" style="margin-top:6px">Views that pass TikTok's test: 5 seconds or more, in the For You feed, one per account. Most creators see 60–80%.</p>
+            </div>
+            <div class="field">
+              <span class="label" id="tRpmLabel">RPM per qualified view <span class="hint" id="tRpmHint">suggested: $0.85</span></span>
+              <div class="range-row">
+                <input id="tRpm" type="range" min="0.10" max="2" step="0.01" value="0.85" aria-labelledby="tRpmLabel">
+                <output class="range-val" id="tRpmVal" for="tRpm">$0.85</output>
+              </div>
+            </div>
+          </div>
+          <div class="calc-out">
+            <div class="result-main">
+              <div class="k">Estimated monthly rewards</div>
+              <div class="v" id="tMain">$1,785<small>USD</small></div>
+              <div class="s" id="tSub"></div>
+            </div>
+            <div class="kv">
+              <div class="box"><div class="k">Per year</div><div class="v" id="tYear">$21,420</div></div>
+              <div class="box"><div class="k">Qualified views</div><div class="v" id="tQual">2.1M</div></div>
+              <div class="box"><div class="k">Per 1,000 qualified</div><div class="v" id="tPer1k">$0.85</div></div>
+              <div class="box"><div class="k">Per 1,000 raw views</div><div class="v" id="tPerRaw">$0.60</div></div>
+            </div>
+            <div class="cur-grid" id="tCur"></div>
+            <p class="tiny" id="tFx" style="margin-top:6px"></p>
+            <div class="note" id="tNote"></div>
+            <div class="actions">
+              <button class="btn primary" id="tCopy" type="button">Copy estimate</button>
+              <a class="btn" href="youtube-shorts-money-calculator.html">Compare Shorts</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap prose" style="max-width:820px">
+      <h2>What TikTok actually pays for in 2026</h2>
+      <p>Creator Rewards replaced the old Creator Fund in March 2024. It is not a per-view rate card: TikTok calculates a reward per 1,000 qualified views from the country the views come from, watch time and completion, search value, engagement, and the account's ad value. TikTok publishes no number, and its US terms keep a creator's own metrics confidential — so every figure in circulation, including the ones here, comes from creators sharing dashboards.</p>
+      <p>The reported band for 2026 is <b>$0.40 to $1.00 per 1,000 qualified views</b>, with a midpoint near $0.80. US audiences sit around $0.85; finance, business and tech creators in Q4 report $1.00–1.30.</p>
+
+      <div class="qa" style="margin:22px 0">
+        <h3>The rule most people miss</h3>
+        <p>A video must be <b>at least 60 seconds long</b> to earn, must not be a Duet, Stitch or Photo Mode post, and must reach <b>1,000 qualified views</b> before it starts paying at all. A 45-second clip with 2 million views earns exactly nothing from Creator Rewards.</p>
+      </div>
+
+      <h2>Qualified views, not view count</h2>
+      <p>TikTok's own definition of a qualified view:</p>
+      <ul>
+        <li>The viewer watches for <b>5 seconds or more</b> (not 30 — the 30-second claim in many videos is wrong).</li>
+        <li>The view comes from the <b>For You feed</b>, not your profile or a shared link.</li>
+        <li>It is <b>unique</b>: ten rewatches from one account count once.</li>
+        <li>The viewer did not tap "Not interested", and the view is not paid, promoted or fake.</li>
+      </ul>
+      <p>Because of this, a video showing 3 million views typically bills somewhere between 1.8 and 2.4 million qualified views. That is why the calculator asks for a pass rate instead of quietly multiplying your view count by an RPM.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Viewer country</th><th class="num">RPM per 1K qualified</th><th class="num">1M raw views @70%</th><th class="num">10M raw views @70%</th></tr></thead>
+          <tbody>
+            <tr class="hl"><td>United States</td><td class="num">$0.85</td><td class="num">$595</td><td class="num">$5,950</td></tr>
+            <tr><td>United Kingdom</td><td class="num">$0.70</td><td class="num">$490</td><td class="num">$4,900</td></tr>
+            <tr><td>Germany</td><td class="num">$0.62</td><td class="num">$434</td><td class="num">$4,340</td></tr>
+            <tr><td>France</td><td class="num">$0.58</td><td class="num">$406</td><td class="num">$4,060</td></tr>
+            <tr><td>Japan</td><td class="num">$0.55</td><td class="num">$385</td><td class="num">$3,850</td></tr>
+            <tr><td>South Korea</td><td class="num">$0.52</td><td class="num">$364</td><td class="num">$3,640</td></tr>
+            <tr><td>Brazil</td><td class="num">$0.32</td><td class="num">$224</td><td class="num">$2,240</td></tr>
+            <tr><td>Global estimate</td><td class="num">$0.65</td><td class="num">$455</td><td class="num">$4,550</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">Creator-reported benchmarks compiled in 2026 (Elev8or, Uplonic, Influencer Marketing Hub summaries), not a TikTok rate card. Views from outside the eight program countries do not qualify, whatever country your account is registered in.</p>
+
+      <h2>Eligibility checklist</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Requirement</th><th>What you need</th></tr></thead>
+          <tbody>
+            <tr><td>Age</td><td>18 or older — <b>19 in South Korea</b></td></tr>
+            <tr><td>Followers</td><td>10,000 authentic followers — <b>50,000 in Japan and South Korea</b></td></tr>
+            <tr><td>Recent views</td><td>100,000 authentic views in the last 30 days</td></tr>
+            <tr><td>Account</td><td>Personal account in good standing; not Business, Organization, government or political</td></tr>
+            <tr><td>Country</td><td>US, UK, Germany, France, Japan, South Korea, Brazil or Mexico — live there, account registered there</td></tr>
+            <tr><td>Content</td><td>Videos 1 minute or longer, original, no unlicensed music</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small" style="margin-top:10px">Rejected applications can usually reapply after 30 days (24 hours on the Creator Academy version of the rules).</p>
+
+      <h2>How to raise the reward per view</h2>
+      <p>The formula rewards four things TikTok can measure, and only two of them are under your control after you post:</p>
+      <ol>
+        <li><b>Play duration and finish rate.</b> Longer average watch time on a 60–90 second video beats a view spike. Open with the payoff, not a greeting.</li>
+        <li><b>Search value.</b> Videos matching what people search on TikTok earn more. Say the search phrase in the first three seconds and put it in the caption.</li>
+        <li><b>Engagement.</b> Saves and shares count; comments that start a thread count more than emoji replies.</li>
+        <li><b>Audience country.</b> You cannot fake this — VPN views do not qualify — but you can post at times your US or UK audience is awake, and write captions in the language of the market you want.</li>
+      </ol>
+
+      <h2>Creator Rewards vs the rest</h2>
+      <p>For the same 1 million raw views, Creator Rewards pays about <b>$595</b> with a US audience, YouTube Shorts about <b>$330</b>, and Instagram Reels close to nothing without an invitation. But TikTok's reach is doing a different job: those views also feed brand deals, TikTok Shop commissions and affiliate income, which usually dwarf the rewards.</p>
+      <p>One 50K-follower account averaging 15K views per post can charge $100–$300 for a single sponsored video — the same as roughly half a million qualified views. Price the brand deal before you chase another million views. <a href="influencer-sponsorship-rate-calculator.html">Open the sponsorship calculator →</a></p>
+    </div>
+  </section>
+
+  <div class="wrap ad-slot" aria-hidden="true"><!-- AdSense Slot: before the FAQ --></div>
+
+  <section id="faq" class="tight">
+    <div class="wrap">
+      <h2 style="margin-bottom:16px">TikTok payout FAQ</h2>
+
+      <details class="faq" open>
+        <summary>How much does TikTok pay for 1 million views in 2026?</summary>
+        <div class="a"><p>With US viewers, roughly <b>$595</b> per million <em>raw</em> views — about $850 per million qualified views at a 70% pass rate. A global mix lands near $455. Instagram Reels pays nothing comparable without a bonus invite, and Shorts pays about $330.</p></div>
+      </details>
+
+      <details class="faq">
+        <summary>Why does my 30-second video earn nothing?</summary>
+        <div class="a"><p>Creator Rewards only pays videos of <b>at least one minute</b>. The US terms say "at least 1 minute"; the Creator Academy says "over 1 minute". Export at 1:05 to avoid the argument entirely. Duets, Stitches and Photo Mode posts are also excluded, and each video needs 1,000 qualified views before it starts earning.</p></div>
+      </details>
+
+      <details class="faq">
+        <summary>Is the $2–6 per 1,000 views figure I saw real?</summary>
+        <div class="a"><p>Those are outliers — usually a single screenshot from a finance creator in a strong Q4, or a US-only audience with exceptional watch time. The 2026 consensus range is <b>$0.40–$1.00</b>, with a top end near $1.30. Planning around $2+ per 1,000 will make every other decision wrong.</p></div>
+      </details>
+
+      <details class="faq">
+        <summary>Do I need 10,000 followers or 50,000?</summary>
+        <div class="a"><p>10,000 authentic followers in most program countries, but the Japan and South Korea terms ask for <b>50,000</b>. If your account is registered there and the program stays locked at 10K, that is why. You also need 100,000 authentic views in the last 30 days.</p></div>
+      </details>
+
+      <details class="faq">
+        <summary>When does TikTok pay out?</summary>
+        <div class="a"><p>Rewards for a month are paid around the <b>15th of the following month</b>, once you pass the minimum payout, with tax and payment details completed. TikTok can apply monthly or annual caps to an account's rewards without publishing the amount.</p></div>
+      </details>
+    </div>
+  </section>
+
+  <section class="tight">
+    <div class="wrap">
+      <h2 style="margin-bottom:14px">Next</h2>
+      <div class="cards-3">
+        <a class="link-card" href="youtube-shorts-money-calculator.html"><div class="t">YouTube Shorts calculator</div><div class="d">Lower RPM, but far more views per upload.</div><span class="arrow">Open →</span></a>
+        <a class="link-card" href="influencer-sponsorship-rate-calculator.html"><div class="t">Sponsorship rate calculator</div><div class="d">What a brand should pay for your next post.</div><span class="arrow">Open →</span></a>
+        <a class="link-card" href="./"><div class="t">All-in-one calculator</div><div class="d">Compare every platform on the same view count.</div><span class="arrow">Open →</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div>
+      <h4>CreatorCalc</h4>
+      <p>Free calculators for short-form creators: what platforms pay per 1,000 views, and what a brand should pay for a post. Everything runs in your browser.</p>
+      <p style="margin-top:10px">Not affiliated with YouTube, Google, TikTok, ByteDance or Meta.</p>
+    </div>
+    <div>
+      <h4>Calculators</h4>
+      <ul class="foot-nav">
+        <li><a href="./">Revenue &amp; sponsorship</a></li>
+        <li><a href="youtube-shorts-money-calculator.html">YouTube Shorts</a></li>
+        <li><a href="tiktok-money-calculator.html">TikTok Creator Rewards</a></li>
+        <li><a href="influencer-sponsorship-rate-calculator.html">Sponsorship rate</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <ul class="foot-nav">
+        <li><a href="about.html">About &amp; sources</a></li>
+        <li><a href="privacy.html">Privacy policy</a></li>
+        <li><a href="./#rates">2026 rate card</a></li>
+        <li><a href="./#faq">FAQ</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 CreatorCalc · Rates verified 10 December 2026</span>
+    <span><a href="about.html">About</a> · <a href="privacy.html">Privacy</a></span>
+  </div>
+</footer>
+
+<script src="assets/calc.js" defer></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var CRC = window.CRC, $ = function (id) { return document.getElementById(id); };
+  var PROGRAM = ["us", "uk", "de", "fr", "jp", "kr", "br", "mix"];
+  var list = CRC.countries.filter(function (c) { return PROGRAM.indexOf(c.id) > -1; });
+  CRC.fillSelect($("tCountry"), list, "id", "name");
+  CRC.fillSelect($("tNiche"), CRC.niches, "id", "name");
+  $("tCountry").value = "us";
+  var touched = false;
+
+  function suggested() {
+    return CRC.revenue({ platform: "tiktok", country: $("tCountry").value, niche: $("tNiche").value, views: 1000 }).rpm;
+  }
+  function sync(force) {
+    if (!force && touched) return;
+    var r = suggested();
+    $("tRpm").value = Math.min(2, Math.max(0.1, r));
+    $("tRpmHint").textContent = "suggested: " + CRC.money(r, "USD", 2);
+    touched = false;
+  }
+  function render() {
+    var views = CRC.parseInt($("tViews").value);
+    var qr = parseInt($("tQr").value, 10) / 100;
+    var rpm = parseFloat($("tRpm").value) || 0;
+    var qualified = views * qr;
+    var monthly = qualified / 1000 * rpm;
+    $("tMain").innerHTML = CRC.money(monthly, "USD") + "<small>USD</small>";
+    $("tSub").textContent = CRC.num(qualified) + " qualified views × " + CRC.money(rpm, "USD", 2) + " RPM";
+    $("tYear").textContent = CRC.money(monthly * 12, "USD");
+    $("tQual").textContent = CRC.num(qualified);
+    $("tPer1k").textContent = CRC.money(rpm, "USD", 2);
+    $("tPerRaw").textContent = CRC.money(views ? monthly / views * 1000 : 0, "USD", 2);
+    $("tQrVal").textContent = Math.round(qr * 100) + "%";
+    $("tQrOut").textContent = Math.round(qr * 100) + "%";
+    $("tRpmVal").textContent = CRC.money(rpm, "USD", 2);
+    CRC.currencyCells($("tCur"), monthly);
+    $("tFx").textContent = CRC.fxNote();
+    var note = $("tNote");
+    note.className = "note";
+    note.innerHTML = "<span><b>1 minute minimum.</b> Only videos of 60 seconds or more earn, and every video needs 1,000 qualified views before rewards start. At a 70% pass rate, 1M raw views pays like " + CRC.num(1000000 * qr) + " qualified views.</span>";
+  }
+  $("tCountry").addEventListener("change", function () { sync(true); render(); });
+  $("tNiche").addEventListener("change", function () { sync(true); render(); });
+  $("tRpm").addEventListener("input", function () { touched = true; render(); });
+  $("tQr").addEventListener("input", render);
+  $("tViews").addEventListener("input", render);
+  $("tViews").addEventListener("change", function () { this.value = CRC.parseInt(this.value).toLocaleString("en-US"); render(); });
+  Array.prototype.forEach.call(document.querySelectorAll("#tChips .chip"), function (chip) {
+    chip.addEventListener("click", function () {
+      Array.prototype.forEach.call(document.querySelectorAll("#tChips .chip"), function (c) { c.classList.remove("on"); });
+      chip.classList.add("on");
+      $("tViews").value = CRC.parseInt(chip.getAttribute("data-views")).toLocaleString("en-US");
+      render();
+    });
+  });
+  $("tCopy").addEventListener("click", function () {
+    var views = CRC.parseInt($("tViews").value), qr = parseInt($("tQr").value, 10) / 100, rpm = parseFloat($("tRpm").value);
+    var m = views * qr / 1000 * rpm;
+    CRC.copy("TikTok Creator Rewards estimate: " + CRC.num(views) + " views at " + Math.round(qr * 100) + "% qualified, $" +
+      rpm.toFixed(2) + " RPM = " + CRC.money(m, "USD") + "/month (" + CRC.money(m * 12, "USD") + "/year). creatorcalc", this);
+  });
+  sync(true); render();
+  CRC.initFX(function () { render(); });
+});
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://happytime1991.github.io/creator-revenue-calculator/tiktok-money-calculator.html#app",
+      "name": "TikTok Creator Rewards Calculator",
+      "url": "https://happytime1991.github.io/creator-revenue-calculator/tiktok-money-calculator.html",
+      "description": "Free 2026 TikTok Creator Rewards calculator: applies a qualified-view rate to monthly views and converts the result into monthly and yearly income using country RPM benchmarks, in USD, KRW, EUR, GBP and JPY.",
+      "applicationCategory": "FinanceApplication",
+      "applicationSubCategory": "Creator earnings calculator",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "isAccessibleForFree": true,
+      "inLanguage": "en",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://happytime1991.github.io/creator-revenue-calculator/tiktok-money-calculator.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does TikTok pay for 1 million views in 2026?",
+          "acceptedAnswer": { "@type": "Answer", "text": "With US viewers, roughly $595 per million raw views — about $850 per million qualified views at a 70% pass rate. A global mix lands near $455. Instagram Reels pays nothing comparable without a bonus invite, and YouTube Shorts pays about $330." }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my 30-second video earn nothing?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Creator Rewards only pays videos of at least one minute. The US terms say at least 1 minute and the Creator Academy says over 1 minute, so export at 1:05. Duets, Stitches and Photo Mode posts are excluded, and each video needs 1,000 qualified views before it starts earning." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the $2–6 per 1,000 views figure I saw real?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Those are outliers, usually a single screenshot from a finance creator in a strong Q4 or a US-only audience with exceptional watch time. The 2026 consensus range is $0.40-$1.00, with a top end near $1.30." }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need 10,000 followers or 50,000?",
+          "acceptedAnswer": { "@type": "Answer", "text": "10,000 authentic followers in most program countries, but the Japan and South Korea terms ask for 50,000. You also need 100,000 authentic views in the last 30 days and a personal account in one of the eight program countries." }
+        },
+        {
+          "@type": "Question",
+          "name": "When does TikTok pay out?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Rewards for a month are paid around the 15th of the following month, once you pass the minimum payout with tax and payment details completed. TikTok can apply monthly or annual caps to an account's rewards without publishing the amount." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Creator revenue calculator", "item": "https://happytime1991.github.io/creator-revenue-calculator/" },
+        { "@type": "ListItem", "position": 2, "name": "TikTok Creator Rewards calculator", "item": "https://happytime1991.github.io/creator-revenue-calculator/tiktok-money-calculator.html" }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>

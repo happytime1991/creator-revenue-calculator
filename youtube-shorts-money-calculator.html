@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YouTube Shorts Money Calculator: RPM by Country (2026)</title>
+<meta name="description" content="See what your YouTube Shorts views pay in 2026. Enter monthly views and audience country for an RPM-based estimate in USD, KRW, EUR, GBP and JPY.">
+<link rel="canonical" href="https://happytime1991.github.io/creator-revenue-calculator/youtube-shorts-money-calculator.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#070a12">
+<meta name="author" content="CreatorCalc">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CreatorCalc">
+<meta property="og:title" content="YouTube Shorts Money Calculator — RPM by Country (2026)">
+<meta property="og:description" content="Shorts pay from a shared pool, not from your video's ads. Estimate monthly and yearly Shorts revenue at 2026 RPMs by audience country and niche.">
+<meta property="og:url" content="https://happytime1991.github.io/creator-revenue-calculator/youtube-shorts-money-calculator.html">
+<meta property="og:image" content="https://happytime1991.github.io/creator-revenue-calculator/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="YouTube Shorts Money Calculator — RPM by Country (2026)">
+<meta name="twitter:description" content="US audience $0.33 per 1,000 Shorts views. Drag the RPM to match your dashboard and see the monthly and yearly figure.">
+<meta name="twitter:image" content="https://happytime1991.github.io/creator-revenue-calculator/assets/og-image.png">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070a12'/%3E%3Cpath d='M32 15v34M18 25h20a7 7 0 0 1 0 14H18' stroke='%237cf5a8' stroke-width='6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#calc">Skip to the calculator</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="./" aria-label="CreatorCalc home">
+      <span class="brand-mark" aria-hidden="true">C</span><span class="brand-text">Creator<span>Calc</span></span>
+    </a>
+    <nav class="head-nav" aria-label="Sections">
+      <a href="./">Calculator</a>
+      <a href="youtube-shorts-money-calculator.html" aria-current="page">Shorts</a>
+      <a href="tiktok-money-calculator.html">TikTok</a>
+      <a href="influencer-sponsorship-rate-calculator.html">Sponsorship</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" style="padding-bottom:8px">
+    <div class="wrap">
+      <nav class="crumb" aria-label="Breadcrumb">
+        <a href="./">Home</a><span class="sep">/</span><span>YouTube Shorts money calculator</span>
+      </nav>
+      <span class="eyebrow">YouTube Shorts · 2026</span>
+      <h1>YouTube Shorts money calculator</h1>
+      <p class="lead">Shorts do not pay per view the way long-form does. Ad revenue from the Shorts feed is pooled by country, allocated by engaged views, and you keep 45% of your allocation. This calculator turns a monthly view count into the number that actually lands in your account.</p>
+      <p class="hero-note">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1.5l2 4.1 4.5.6-3.3 3.2.8 4.5L8 11.8l-4 2.1.8-4.5L1.5 6.2 6 5.6 8 1.5z" stroke="#7cf5a8" stroke-width="1.3" stroke-linejoin="round"/></svg>
+        <span>US-heavy audience: median <b>$0.33</b> per 1,000 views. Mixed global audience: <b>$0.15–0.25</b>. Checked 10 December 2026.</span>
+      </p>
+    </div>
+  </section>
+
+  <div class="wrap ad-slot" aria-hidden="true"><!-- AdSense Slot: leaderboard under the page title --></div>
+
+  <section id="calc" class="tight">
+    <div class="wrap">
+      <div class="card">
+        <div class="card-head">
+          <h2 style="font-size:18px">Shorts views → money</h2>
+          <span class="pill mint">45% creator share</span>
+        </div>
+        <div class="calc-grid">
+          <div class="calc-inputs">
+            <div class="two-col">
+              <div class="field">
+                <label for="sCountry">Audience country</label>
+                <select id="sCountry"></select>
+              </div>
+              <div class="field">
+                <label for="sNiche">Niche</label>
+                <select id="sNiche"></select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="sViews">Monthly Shorts views</label>
+              <input class="big" id="sViews" type="text" inputmode="numeric" autocomplete="off" value="5,000,000">
+              <div class="chips" id="sChips">
+                <button class="chip" data-views="100000">100K</button>
+                <button class="chip" data-views="1000000">1M</button>
+                <button class="chip on" data-views="5000000">5M</button>
+                <button class="chip" data-views="30000000">30M</button>
+              </div>
+            </div>
+            <div class="field">
+              <span class="label" id="sRpmLabel">Shorts RPM <span class="hint" id="sRpmHint">suggested: $0.33</span></span>
+              <div class="range-row">
+                <input id="sRpm" type="range" min="0.005" max="1.5" step="0.01" value="0.33" aria-labelledby="sRpmLabel">
+                <output class="range-val" id="sRpmVal" for="sRpm">$0.33</output>
+              </div>
+              <p class="tiny" style="margin-top:6px">Find yours in YouTube Studio → Analytics → Revenue → RPM, filtered to Shorts.</p>
+            </div>
+          </div>
+          <div class="calc-out">
+            <div class="result-main">
+              <div class="k">Estimated monthly Shorts revenue</div>
+              <div class="v" id="sMain">$1,650<small>USD</small></div>
+              <div class="s" id="sSub">5,000,000 views × $0.33 RPM</div>
+            </div>
+            <div class="kv">
+              <div class="box"><div class="k">Per year</div><div class="v" id="sYear">$19,800</div></div>
+              <div class="box"><div class="k">Per 1,000 views</div><div class="v" id="sPer1k">$0.33</div></div>
+              <div class="box"><div class="k">Per day</div><div class="v" id="sDay">$54.28</div></div>
+              <div class="box"><div class="k">Views for $1,000/mo</div><div class="v" id="sNeeded">3.0M</div></div>
+            </div>
+            <div class="cur-grid" id="sCur"></div>
+            <p class="tiny" id="sFx" style="margin-top:6px"></p>
+            <div class="note" id="sNote"></div>
+            <div class="actions">
+              <button class="btn primary" id="sCopy" type="button">Copy estimate</button>
+              <a class="btn" href="tiktok-money-calculator.html">Compare TikTok</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap prose" style="max-width:820px">
+      <h2>How YouTube pays for Shorts (and why the number is small)</h2>
+      <p>Long-form videos carry ads on their own watch page: an advertiser bids, an ad plays, and the creator receives 55% of the net revenue. Shorts have no watch page. Ads run <em>between</em> Shorts in the feed, so YouTube cannot attribute a given ad to a given video. Instead, each month:</p>
+      <ol>
+        <li>Ad revenue from the Shorts feed is collected per country.</li>
+        <li>A share of it — after music licensing — goes into a <b>Creator Pool</b> for that country.</li>
+        <li>The pool is divided among monetizing creators by their share of <b>engaged views</b>.</li>
+        <li>You receive <b>45%</b> of the revenue allocated to you.</li>
+      </ol>
+      <p>The important consequence: your Shorts income depends on what other creators in your country earned views on, not only on your own video. Two channels with the same view count in the same country get the same allocation, whatever their topic — the niche effect comes through in <em>which</em> advertisers are bidding in that market, not through a per-video rate.</p>
+
+      <h3>What music costs you</h3>
+      <p>A Short with one licensed track sends half of the revenue tied to its engaged views to music licensing and half to the pool. With two tracks, only one third reaches the pool. You still keep 45% of your allocation — but the allocation is built from a smaller slice. That is why a channel posting trend-driven, music-heavy Shorts often sees an RPM below $0.10 while a talking-head channel in the same country sees $0.20–$0.33.</p>
+
+      <div class="qa" style="margin:22px 0">
+        <h3>Rule of thumb</h3>
+        <p>1 million Shorts views with a US audience ≈ <b>$330</b>. The same million views with a global mix ≈ <b>$150–250</b>. An Indian audience ≈ <b>$20</b>. The gap between markets is about 16×, which is why audience geography matters more than almost anything else you can change.</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Audience country</th><th class="num">Shorts RPM</th><th class="num">1M views</th><th class="num">10M views</th></tr></thead>
+          <tbody>
+            <tr class="hl"><td>United States</td><td class="num">$0.33</td><td class="num">$330</td><td class="num">$3,300</td></tr>
+            <tr><td>Australia</td><td class="num">$0.19</td><td class="num">$190</td><td class="num">$1,900</td></tr>
+            <tr><td>South Korea</td><td class="num">$0.19</td><td class="num">$190</td><td class="num">$1,900</td></tr>
+            <tr><td>United Kingdom</td><td class="num">$0.17</td><td class="num">$170</td><td class="num">$1,700</td></tr>
+            <tr><td>Canada</td><td class="num">$0.17</td><td class="num">$170</td><td class="num">$1,700</td></tr>
+            <tr><td>Germany</td><td class="num">$0.16</td><td class="num">$160</td><td class="num">$1,600</td></tr>
+            <tr><td>Japan</td><td class="num">$0.14</td><td class="num">$140</td><td class="num">$1,400</td></tr>
+            <tr><td>Taiwan</td><td class="num">$0.14</td><td class="num">$140</td><td class="num">$1,400</td></tr>
+            <tr><td>India</td><td class="num">$0.02</td><td class="num">$20</td><td class="num">$200</td></tr>
+            <tr><td>Global mix</td><td class="num">$0.18</td><td class="num">$180</td><td class="num">$1,800</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">General-interest niche. Source: AIR Media-Tech, 274 channels / 3,044 channel-months through the YouTube Analytics API, 2026. France and Brazil are modelled from the global median because neither appears in the published top-12 country table.</p>
+
+      <h2>Five things that move your Shorts RPM</h2>
+      <ul>
+        <li><b>Audience country.</b> Advertisers bid per market. A US view is worth roughly 16 Indian views in the Shorts pool.</li>
+        <li><b>Music licensing.</b> One track halves the pool contribution; two tracks cut it to a third.</li>
+        <li><b>Season.</b> Q4 ad budgets lift RPM; January and February are the trough. A 30–40% swing across the year is normal.</li>
+        <li><b>Engaged view rate.</b> The pool is split by engaged views, so a Short people swipe away in under a second contributes less than one watched to the end.</li>
+        <li><b>Niche, indirectly.</b> Finance and B2B audiences pull higher advertiser bids into the country pool; gaming and comedy sit at the bottom of the same pool.</li>
+      </ul>
+
+      <h2>How to earn more from the same views</h2>
+      <p>The honest answer is that Shorts RPM has a ceiling near $0.33 in the best market. Three things beat optimising RPM:</p>
+      <ol>
+        <li><b>Add long-form.</b> One long-form view is worth roughly 10–30 Shorts views. A weekly 8-minute video fed by Shorts discovery usually out-earns a doubling of Shorts output.</li>
+        <li><b>Sell one brand deal a month.</b> A 100K-follower account averaging 50K views can quote $500–$1,700 for a single TikTok or Reels post — more than 5 million Shorts views pay. See the <a href="influencer-sponsorship-rate-calculator.html">sponsorship rate calculator</a>.</li>
+        <li><b>Turn views into a product.</b> Templates, courses, affiliate links, memberships. The Shorts RPM is a floor, not a business model.</li>
+      </ol>
+
+      <h2>Eligibility: what you need before Shorts pay anything</h2>
+      <p>Shorts monetization requires the YouTube Partner Program, and YPP has two alternative doors:</p>
+      <ul>
+        <li><b>1,000 subscribers + 10 million public Shorts views in 90 days</b>, or</li>
+        <li><b>1,000 subscribers + 4,000 public watch hours in 12 months</b> (long-form and live).</li>
+      </ul>
+      <p>You also have to accept the <b>Shorts Monetization Module</b> in YouTube Studio → Settings → Agreements. Without it, Shorts views earn nothing even after you are accepted into YPP. Payments start once you pass the $100 threshold and complete tax and payment details.</p>
+      <p class="small">Not affiliated with YouTube or Google. Figures are 2026 benchmarks, not a promise of earnings.</p>
+    </div>
+  </section>
+
+  <div class="wrap ad-slot" aria-hidden="true"><!-- AdSense Slot: before the FAQ --></div>
+
+  <section id="faq" class="tight">
+    <div class="wrap">
+      <h2 style="margin-bottom:16px">Shorts earnings FAQ</h2>
+
+      <details class="faq" open>
+        <summary>How much do 1 million Shorts views pay?</summary>
+        <div class="a"><p>About <b>$330</b> with a US audience, <b>$170–190</b> with UK, Canadian, Australian or Korean viewers, and <b>$20</b> with an Indian audience. A mixed global audience lands near <b>$180</b>. These are 2026 medians for a general-interest channel.</p></div>
+      </details>
+
+      <details class="faq">
+        <summary>Why did my RPM drop from $0.30 to $0.08?</summary>
+        <div class="a"><p>Check three things: whether the recent uploads used licensed music (one track halves the pool contribution), whether the audience shifted to a lower-CPM country, and whether the month sat outside Q4. Shorts RPM is a pooled, per-country average — it moves even when your own content does not.</p></div>
+      </details>
+
+      <details class="faq">
+        <summary>Do Shorts views count toward the 4,000 watch hours?</summary>
+        <div class="a"><p>No. Shorts views count toward the separate <b>10 million Shorts views in 90 days</b> path. The 4,000-hour path counts public long-form and live watch time in the last 12 months. Either path, plus 1,000 subscribers, gets you into YPP.</p></div>
+      </details>
+
+      <details class="faq">
+        <summary>Are Shorts paid per view or per impression?</summary>
+        <div class="a"><p>Neither, strictly. There is a fixed rate per engaged view: revenue is pooled per country, allocated by share of engaged views, and paid at 45%. "Engaged views" is YouTube's count of views that passed its engagement threshold, which is why your Studio RPM differs from views × any constant.</p></div>
+      </details>
+
+      <details class="faq">
+        <summary>Can I make a living from Shorts alone?</summary>
+        <div class="a"><p>At $0.33 RPM you need roughly <b>3 million views a month</b> for $1,000 before tax. That is achievable for a mid-size channel, but the income is unstable because it depends on the country pool and the ad market. Most full-time short-form creators earn more from brand deals than from Shorts ads — which is what the sponsorship calculator is for.</p></div>
+      </details>
+    </div>
+  </section>
+
+  <section class="tight">
+    <div class="wrap">
+      <h2 style="margin-bottom:14px">Next</h2>
+      <div class="cards-3">
+        <a class="link-card" href="tiktok-money-calculator.html"><div class="t">TikTok Creator Rewards calculator</div><div class="d">The same views usually pay more on TikTok — if they qualify.</div><span class="arrow">Open →</span></a>
+        <a class="link-card" href="influencer-sponsorship-rate-calculator.html"><div class="t">Sponsorship rate calculator</div><div class="d">One brand deal can beat a million Shorts views.</div><span class="arrow">Open →</span></a>
+        <a class="link-card" href="./"><div class="t">All-in-one calculator</div><div class="d">Compare Shorts, TikTok, Reels and long-form side by side.</div><span class="arrow">Open →</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div>
+      <h4>CreatorCalc</h4>
+      <p>Free calculators for short-form creators: what platforms pay per 1,000 views, and what a brand should pay for a post. Everything runs in your browser.</p>
+      <p style="margin-top:10px">Not affiliated with YouTube, Google, TikTok, ByteDance or Meta.</p>
+    </div>
+    <div>
+      <h4>Calculators</h4>
+      <ul class="foot-nav">
+        <li><a href="./">Revenue &amp; sponsorship</a></li>
+        <li><a href="youtube-shorts-money-calculator.html">YouTube Shorts</a></li>
+        <li><a href="tiktok-money-calculator.html">TikTok Creator Rewards</a></li>
+        <li><a href="influencer-sponsorship-rate-calculator.html">Sponsorship rate</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <ul class="foot-nav">
+        <li><a href="about.html">About &amp; sources</a></li>
+        <li><a href="privacy.html">Privacy policy</a></li>
+        <li><a href="./#rates">2026 rate card</a></li>
+        <li><a href="./#faq">FAQ</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 CreatorCalc · Rates verified 10 December 2026</span>
+    <span><a href="about.html">About</a> · <a href="privacy.html">Privacy</a></span>
+  </div>
+</footer>
+
+<script src="assets/calc.js" defer></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var CRC = window.CRC, $ = function (id) { return document.getElementById(id); };
+  CRC.fillSelect($("sCountry"), CRC.countries, "id", "name");
+  CRC.fillSelect($("sNiche"), CRC.niches, "id", "name");
+  $("sCountry").value = "us";
+  var touched = false;
+
+  function suggested() {
+    return CRC.revenue({ platform: "shorts", country: $("sCountry").value, niche: $("sNiche").value, views: 1000 }).rpm;
+  }
+  function sync(force) {
+    if (!force && touched) return;
+    var r = suggested();
+    $("sRpm").value = Math.min(1.5, Math.max(0.005, r));
+    $("sRpmHint").textContent = "suggested: " + CRC.money(r, "USD", 3);
+    touched = false;
+  }
+  function render() {
+    var views = CRC.parseInt($("sViews").value);
+    var rpm = parseFloat($("sRpm").value) || 0;
+    var monthly = views / 1000 * rpm;
+    $("sMain").innerHTML = CRC.money(monthly, "USD") + "<small>USD</small>";
+    $("sSub").textContent = CRC.num(views) + " views × " + CRC.money(rpm, "USD", 3) + " RPM";
+    $("sYear").textContent = CRC.money(monthly * 12, "USD");
+    $("sPer1k").textContent = CRC.money(rpm, "USD", 3);
+    $("sDay").textContent = CRC.money(monthly / 30.4, "USD");
+    $("sNeeded").textContent = rpm > 0 ? CRC.num(1000 / rpm * 1000) : "—";
+    $("sRpmVal").textContent = CRC.money(rpm, "USD", rpm < 0.1 ? 3 : 2);
+    CRC.currencyCells($("sCur"), monthly);
+    $("sFx").textContent = CRC.fxNote();
+    var note = $("sNote");
+    note.className = "note";
+    note.innerHTML = "<span>Room to grow: the highest Shorts RPM in the 2026 dataset was <b>$1.48</b> (small music channels, Content ID revenue). A talking-head channel with a US audience can reach $0.20–0.33; music-driven Shorts typically sit under $0.10.</span>";
+  }
+  $("sCountry").addEventListener("change", function () { sync(true); render(); });
+  $("sNiche").addEventListener("change", function () { sync(true); render(); });
+  $("sRpm").addEventListener("input", function () { touched = true; render(); });
+  $("sViews").addEventListener("input", render);
+  $("sViews").addEventListener("change", function () { this.value = CRC.parseInt(this.value).toLocaleString("en-US"); render(); });
+  Array.prototype.forEach.call(document.querySelectorAll("#sChips .chip"), function (chip) {
+    chip.addEventListener("click", function () {
+      Array.prototype.forEach.call(document.querySelectorAll("#sChips .chip"), function (c) { c.classList.remove("on"); });
+      chip.classList.add("on");
+      $("sViews").value = CRC.parseInt(chip.getAttribute("data-views")).toLocaleString("en-US");
+      render();
+    });
+  });
+  $("sCopy").addEventListener("click", function () {
+    var views = CRC.parseInt($("sViews").value), rpm = parseFloat($("sRpm").value);
+    CRC.copy("YouTube Shorts estimate: " + CRC.num(views) + " views/month at $" + rpm.toFixed(3) + " RPM = " +
+      CRC.money(views / 1000 * rpm, "USD") + "/month (" + CRC.money(views / 1000 * rpm * 12, "USD") + "/year). " +
+      CRC.country($("sCountry").value).name + " audience · creatorcalc", this);
+  });
+  sync(true); render();
+  CRC.initFX(function () { render(); });
+});
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://happytime1991.github.io/creator-revenue-calculator/youtube-shorts-money-calculator.html#app",
+      "name": "YouTube Shorts Money Calculator",
+      "url": "https://happytime1991.github.io/creator-revenue-calculator/youtube-shorts-money-calculator.html",
+      "description": "Free 2026 YouTube Shorts earnings calculator: converts monthly Shorts views into estimated revenue using country and niche RPM benchmarks, with the 45% Creator Pool share explained, in USD, KRW, EUR, GBP and JPY.",
+      "applicationCategory": "FinanceApplication",
+      "applicationSubCategory": "Creator earnings calculator",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "isAccessibleForFree": true,
+      "inLanguage": "en",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://happytime1991.github.io/creator-revenue-calculator/youtube-shorts-money-calculator.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much do 1 million Shorts views pay?",
+          "acceptedAnswer": { "@type": "Answer", "text": "About $330 with a US audience, $170-$190 with UK, Canadian, Australian or Korean viewers, and $20 with an Indian audience. A mixed global audience lands near $180. These are 2026 medians for a general-interest channel." }
+        },
+        {
+          "@type": "Question",
+          "name": "Why did my RPM drop from $0.30 to $0.08?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Check three things: whether recent uploads used licensed music (one track halves the pool contribution), whether the audience shifted to a lower-CPM country, and whether the month sat outside Q4. Shorts RPM is a pooled, per-country average and moves even when your own content does not." }
+        },
+        {
+          "@type": "Question",
+          "name": "Do Shorts views count toward the 4,000 watch hours?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Shorts views count toward the separate 10 million Shorts views in 90 days path. The 4,000-hour path counts public long-form and live watch time in the last 12 months. Either path, plus 1,000 subscribers, gets you into the YouTube Partner Program." }
+        },
+        {
+          "@type": "Question",
+          "name": "Are Shorts paid per view or per impression?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Neither, strictly. There is no fixed rate per view: revenue is pooled per country, allocated by share of engaged views, and paid at 45%. Engaged views are YouTube's count of views that passed its engagement threshold, which is why Studio RPM differs from views multiplied by a constant." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I make a living from Shorts alone?",
+          "acceptedAnswer": { "@type": "Answer", "text": "At $0.33 RPM you need roughly 3 million views a month for $1,000 before tax. That is achievable for a mid-size channel, but the income is unstable because it depends on the country pool and the ad market. Most full-time short-form creators earn more from brand deals than from Shorts ads." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Creator revenue calculator", "item": "https://happytime1991.github.io/creator-revenue-calculator/" },
+        { "@type": "ListItem", "position": 2, "name": "YouTube Shorts money calculator", "item": "https://happytime1991.github.io/creator-revenue-calculator/youtube-shorts-money-calculator.html" }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
