@@ -320,7 +320,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   function syncViews() {
     var v = CRC.suggestViews($("spPlatform").value, CRC.parseInt($("spFollowers").value));
-    $("spViews").value = v.toLocaleString("en-US");
+    $("spViews").value = CRC.group(v, 0);
     $("spViewsHint").textContent = "typical: " + CRC.num(v);
   }
 
@@ -330,9 +330,9 @@ document.addEventListener("DOMContentLoaded", function () {
     render();
   });
   $("spFollowers").addEventListener("input", function () { if (!viewsEdited) syncViews(); render(); });
-  $("spFollowers").addEventListener("change", function () { this.value = CRC.parseInt(this.value).toLocaleString("en-US"); render(); });
+  $("spFollowers").addEventListener("change", function () { this.value = CRC.group(CRC.parseInt(this.value), 0); render(); });
   $("spViews").addEventListener("input", function () { viewsEdited = true; render(); });
-  $("spViews").addEventListener("change", function () { this.value = CRC.parseInt(this.value).toLocaleString("en-US"); render(); });
+  $("spViews").addEventListener("change", function () { this.value = CRC.group(CRC.parseInt(this.value), 0); render(); });
   ["spEng", "spNiche", "addUsage", "addExclusive", "addWhitelist", "addRush"].forEach(function (id) {
     $(id).addEventListener("input", render);
     $(id).addEventListener("change", render);

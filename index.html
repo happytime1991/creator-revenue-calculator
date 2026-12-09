@@ -660,14 +660,14 @@ document.addEventListener("DOMContentLoaded", function () {
   $("revReset").addEventListener("click", function () { syncRpmToSuggested(true); renderRevenue(); });
   $("revViews").addEventListener("input", renderRevenue);
   $("revViews").addEventListener("change", function () {
-    this.value = CRC.parseInt(this.value).toLocaleString("en-US");
+    this.value = CRC.group(CRC.parseInt(this.value), 0);
     renderRevenue();
   });
   Array.prototype.forEach.call(document.querySelectorAll("#revChips .chip"), function (chip) {
     chip.addEventListener("click", function () {
       Array.prototype.forEach.call(document.querySelectorAll("#revChips .chip"), function (c) { c.classList.remove("on"); });
       chip.classList.add("on");
-      $("revViews").value = CRC.parseInt(chip.getAttribute("data-views")).toLocaleString("en-US");
+      $("revViews").value = CRC.group(CRC.parseInt(chip.getAttribute("data-views")), 0);
       renderRevenue();
     });
   });
@@ -675,10 +675,12 @@ document.addEventListener("DOMContentLoaded", function () {
     var views = CRC.parseInt($("revViews").value);
     var rpm = parseFloat($("revRpm").value);
     var res = CRC.revenue({ platform: platform, country: $("revCountry").value, niche: $("revNiche").value, views: views });
+    var billedViews = platform === "tiktok" ? views * CRC.TIKTOK_QUALIFIED : views;
+    var monthly = (billedViews / 1000) * rpm;
     var txt = PLAT_LABEL[platform] + " revenue estimate\n" +
       res.country.name + " audience · " + res.niche.name + " niche · " + CRC.num(views) + " views/month\n" +
-      "RPM " + CRC.money(rpm, "USD", 3) + " → " + CRC.money(res.monthly, "USD") + "/month, " + CRC.money(res.monthly * 12, "USD") + "/year\n" +
-      CRC.CURRENCIES.slice(1).map(function (c) { return c + " " + CRC.money(res.monthly, c); }).join(" · ") + "\n" +
+      "RPM " + CRC.money(rpm, "USD", 3) + " → " + CRC.money(monthly, "USD") + "/month, " + CRC.money(monthly * 12, "USD") + "/year\n" +
+      CRC.CURRENCIES.slice(1).map(function (c) { return c + " " + CRC.money(monthly, c); }).join(" · ") + "\n" +
       "creatorcalc · " + CRC.fxNote();
     CRC.copy(txt, this);
   });
@@ -731,7 +733,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   function syncViews(followers) {
     var v = CRC.suggestViews($("spPlatform").value, followers);
-    $("spViews").value = v.toLocaleString("en-US");
+    $("spViews").value = CRC.group(v, 0);
     $("spViewsHint").textContent = "typical: " + CRC.num(v);
   }
 
@@ -747,12 +749,12 @@ document.addEventListener("DOMContentLoaded", function () {
     renderSponsor();
   });
   $("spFollowers").addEventListener("change", function () {
-    this.value = CRC.parseInt(this.value).toLocaleString("en-US");
+    this.value = CRC.group(CRC.parseInt(this.value), 0);
     renderSponsor();
   });
   $("spViews").addEventListener("input", function () { viewsEdited = true; renderSponsor(); });
   $("spViews").addEventListener("change", function () {
-    this.value = CRC.parseInt(this.value).toLocaleString("en-US");
+    this.value = CRC.group(CRC.parseInt(this.value), 0);
     renderSponsor();
   });
   ["spEng", "spNiche", "addUsage", "addExclusive", "addWhitelist", "addRush"].forEach(function (id) {
@@ -802,7 +804,7 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   $("cmpViews").addEventListener("input", renderCompare);
-  $("cmpViews").addEventListener("change", function () { this.value = CRC.parseInt(this.value).toLocaleString("en-US"); renderCompare(); });
+  $("cmpViews").addEventListener("change", function () { this.value = CRC.group(CRC.parseInt(this.value), 0); renderCompare(); });
   $("cmpCountry").addEventListener("change", renderCompare);
   $("cmpCur").addEventListener("change", renderCompare);
 

@@ -325,12 +325,12 @@ document.addEventListener("DOMContentLoaded", function () {
   $("tRpm").addEventListener("input", function () { touched = true; render(); });
   $("tQr").addEventListener("input", render);
   $("tViews").addEventListener("input", render);
-  $("tViews").addEventListener("change", function () { this.value = CRC.parseInt(this.value).toLocaleString("en-US"); render(); });
+  $("tViews").addEventListener("change", function () { this.value = CRC.group(CRC.parseInt(this.value), 0); render(); });
   Array.prototype.forEach.call(document.querySelectorAll("#tChips .chip"), function (chip) {
     chip.addEventListener("click", function () {
       Array.prototype.forEach.call(document.querySelectorAll("#tChips .chip"), function (c) { c.classList.remove("on"); });
       chip.classList.add("on");
-      $("tViews").value = CRC.parseInt(chip.getAttribute("data-views")).toLocaleString("en-US");
+      $("tViews").value = CRC.group(CRC.parseInt(chip.getAttribute("data-views")), 0);
       render();
     });
   });

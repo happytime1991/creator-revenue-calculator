@@ -16,24 +16,31 @@
   CRC.CURRENCIES = ["USD", "KRW", "EUR", "GBP", "JPY"];
   var SYM = { USD: "$", KRW: "₩", EUR: "€", GBP: "£", JPY: "¥" };
 
+  CRC.group = function (value, dp) {
+    if (!isFinite(value)) return "—";
+    var fixed = Math.abs(value).toFixed(dp || 0);
+    var parts = fixed.split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return (value < 0 ? "-" : "") + parts.join(".");
+  };
+
   CRC.money = function (amountUSD, cur, dp) {
     cur = cur || "USD";
     var rate = CRC.FX.rates[cur] || 1;
     var v = amountUSD * rate;
     if (dp === undefined) {
       if (cur === "KRW" || cur === "JPY") dp = 0;
-      else dp = Math.abs(v) < 10 ? 2 : 0;
+      else dp = Math.abs(v) < 0.01 ? 4 : Math.abs(v) < 10 ? 2 : 0;
     }
-    var s = Math.abs(v).toLocaleString("en-US", { minimumFractionDigits: dp, maximumFractionDigits: dp });
-    return (v < 0 ? "-" : "") + SYM[cur] + s;
+    return (v < 0 ? "-" : "") + SYM[cur] + CRC.group(v, dp);
   };
 
   CRC.num = function (n) {
     if (!isFinite(n)) return "—";
-    if (n >= 1e9) return (n / 1e9).toFixed(n >= 1e10 ? 0 : 1).replace(/\.0$/, "") + "B";
-    if (n >= 1e6) return (n / 1e6).toFixed(n >= 1e7 ? 0 : 1).replace(/\.0$/, "") + "M";
-    if (n >= 1e4) return (n / 1e3).toFixed(0) + "K";
-    return Math.round(n).toLocaleString("en-US");
+    if (n >= 1e9) return CRC.group(n / 1e9, n >= 1e10 ? 0 : 1).replace(/\.0$/, "") + "B";
+    if (n >= 1e6) return CRC.group(n / 1e6, n >= 1e7 ? 0 : 1).replace(/\.0$/, "") + "M";
+    if (n >= 1e4) return CRC.group(n / 1e3, 0) + "K";
+    return CRC.group(Math.round(n), 0);
   };
 
   CRC.parseInt = function (str) {
@@ -161,6 +168,7 @@
     var followers = Math.max(0, opts.followers || 0);
     var views = Math.max(0, opts.views || 0);
     var eng = Math.max(0, opts.engagement === undefined ? CRC.platformMeta[platform].engBench : opts.engagement);
+    if (!isFinite(eng)) eng = CRC.platformMeta[platform].engBench;
     var n = CRC.niche(opts.niche);
     var meta = CRC.platformMeta[platform];
     var ti = CRC.tierIndex(followers);
