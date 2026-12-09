@@ -268,8 +268,12 @@ details.faq .a p+p{margin-top:8px}
 .hidden{display:none!important}
 
 /* embed card */
-.embed-preview{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius-sm);overflow:hidden;max-width:480px;margin:0 auto}
-.embed-preview iframe{display:block;width:100%;height:500px;border:0}
+.embed-top{display:grid;gap:20px}
+.embed-preview{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius-sm);overflow:hidden}
+.embed-preview iframe{display:block;width:100%;height:560px;border:0}
+.embed-h{font-size:15px;margin:0 0 10px}
+.embed-list{margin:0 0 16px;padding-left:18px;color:var(--muted);font-size:13.5px;line-height:1.55}
+.embed-list li{margin-bottom:7px}
 .code-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
 .code-head .lbl{font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-2)}
 .code-box{margin:0;font-family:var(--mono);font-size:12px;line-height:1.7;color:#c3cde0;background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius-sm);padding:13px 14px;overflow-x:auto;white-space:pre;-webkit-overflow-scrolling:touch}
@@ -283,6 +287,7 @@ details.faq .a p+p{margin-top:8px}
 .embed-link{font-size:13px;font-weight:650;color:var(--muted)}
 .embed-link:hover{color:var(--mint)}
 
+@media (min-width:800px){.embed-top{grid-template-columns:minmax(0,430px) minmax(0,1fr);gap:26px;align-items:start}}
 @media (max-width:900px){
   .hero-grid,.calc-grid,.split,.cards-3{grid-template-columns:1fr}
   .calc-inputs{border-right:0;border-bottom:1px solid var(--line)}
