@@ -230,9 +230,8 @@ details.faq .a p+p{margin-top:8px}
 .link-card .arrow{color:var(--mint);font-size:13px;font-weight:700;margin-top:9px;display:block}
 
 /* ad slot */
-.ad-slot{min-height:0;margin:26px auto;display:flex;align-items:center;justify-content:center}
-.ad-slot::before{content:"Advertisement";font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#3d4a63}
-.ad-slot[data-filled="true"]::before{content:""}
+.ad-slot{margin:26px auto;display:flex;align-items:center;justify-content:center}
+.ad-slot:empty{margin:0}
 
 /* breadcrumb */
 .crumb{display:flex;gap:7px;align-items:center;font-size:12.5px;color:var(--muted-2);margin-bottom:12px;flex-wrap:wrap}
