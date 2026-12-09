@@ -94,7 +94,7 @@
             <div class="field">
               <span class="label" id="sRpmLabel">Shorts RPM <span class="hint" id="sRpmHint">suggested: $0.33</span></span>
               <div class="range-row">
-                <input id="sRpm" type="range" min="0.005" max="1.5" step="0.01" value="0.33" aria-labelledby="sRpmLabel">
+                <input id="sRpm" type="range" min="0.01" max="1.5" step="0.01" value="0.33" aria-labelledby="sRpmLabel">
                 <output class="range-val" id="sRpmVal" for="sRpm">$0.33</output>
               </div>
               <p class="tiny" style="margin-top:6px">Find yours in YouTube Studio → Analytics → Revenue → RPM, filtered to Shorts.</p>
@@ -284,7 +284,7 @@ document.addEventListener("DOMContentLoaded", function () {
   function sync(force) {
     if (!force && touched) return;
     var r = suggested();
-    $("sRpm").value = Math.min(1.5, Math.max(0.005, r));
+    $("sRpm").value = Math.min(1.5, Math.max(0.01, r));
     $("sRpmHint").textContent = "suggested: " + CRC.money(r, "USD", 3);
     touched = false;
   }

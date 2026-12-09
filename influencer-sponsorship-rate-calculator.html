@@ -296,7 +296,7 @@ document.addEventListener("DOMContentLoaded", function () {
     $("spMid").innerHTML = CRC.money(sp.mid, "USD") + "<small>USD</small>";
     $("spRange").textContent = "Range " + CRC.money(sp.low, "USD") + " – " + CRC.money(sp.high, "USD") + " · median estimate";
     $("spCpm").textContent = CRC.money(sp.realizedCPM, "USD", 0);
-    $("spPer1k").textContent = CRC.money(sp.perFollower * 1000, "USD", 0);
+    $("spPer1k").textContent = CRC.money(sp.perFollower * 1000, "USD");
     $("spEngAdj").textContent = sp.engFactor.toFixed(2) + "×";
     $("spAddOn").textContent = sp.addOn ? "+" + Math.round(sp.addOn * 100) + "%" : "0%";
     CRC.currencyCells($("spCur"), sp.mid);
@@ -343,7 +343,7 @@ document.addEventListener("DOMContentLoaded", function () {
     var lines = ["Sponsored post rate card",
       CRC.platformMeta[sp.platform].name + " · " + sp.tier.label + " (" + CRC.num(sp.followers) + " followers, " + CRC.num(sp.views) + " avg views, " + sp.engagement + "% engagement)",
       "Fee: " + CRC.money(sp.low, "USD") + " – " + CRC.money(sp.high, "USD") + " (recommended " + CRC.money(sp.mid, "USD") + ")",
-      "Effective CPM " + CRC.money(sp.realizedCPM, "USD", 0) + " · " + CRC.money(sp.perFollower * 1000, "USD", 0) + " per 1,000 followers",
+      "Effective CPM " + CRC.money(sp.realizedCPM, "USD", 0) + " · " + CRC.money(sp.perFollower * 1000, "USD") + " per 1,000 followers",
       sp.addOn ? "Includes add-ons: +" + Math.round(sp.addOn * 100) + "%" : "Excludes usage rights, exclusivity and whitelisting",
       "creatorcalc"];
     CRC.copy(lines.join("\n"), this);

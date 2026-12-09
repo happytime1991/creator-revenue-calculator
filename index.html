@@ -573,7 +573,7 @@ document.addEventListener("DOMContentLoaded", function () {
   var platform = "shorts";
   var rpmTouched = false;
   var RANGE = {
-    shorts: { min: 0.005, max: 1.50, step: 0.01 },
+    shorts: { min: 0.01, max: 1.50, step: 0.01 },
     tiktok: { min: 0.10, max: 2.00, step: 0.01 },
     reels: { min: 0.005, max: 0.50, step: 0.005 }
   };
@@ -707,7 +707,7 @@ document.addEventListener("DOMContentLoaded", function () {
     $("spMid").innerHTML = CRC.money(sp.mid, "USD") + "<small>USD</small>";
     $("spRange").textContent = "Range " + CRC.money(sp.low, "USD") + " – " + CRC.money(sp.high, "USD") + " · median estimate";
     $("spCpm").textContent = CRC.money(sp.realizedCPM, "USD", 0);
-    $("spPer1k").textContent = CRC.money(sp.perFollower * 1000, "USD", 0);
+    $("spPer1k").textContent = CRC.money(sp.perFollower * 1000, "USD");
     $("spEngAdj").textContent = sp.engFactor.toFixed(2) + "×";
     $("spAddOn").textContent = sp.addOn ? "+" + Math.round(sp.addOn * 100) + "%" : "0%";
     CRC.currencyCells($("spCur"), sp.mid);
@@ -772,7 +772,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
     var txt = "Sponsored post rate card\n" + CRC.platformMeta[sp.platform].name + " · " + sp.tier.label + " (" + CRC.num(sp.followers) + " followers, " + CRC.num(sp.views) + " avg views)\n" +
       "Fee: " + CRC.money(sp.low, "USD") + " – " + CRC.money(sp.high, "USD") + " (recommended " + CRC.money(sp.mid, "USD") + ")\n" +
-      "Effective CPM " + CRC.money(sp.realizedCPM, "USD", 0) + " · " + CRC.money(sp.perFollower * 1000, "USD", 0) + " per 1,000 followers\n" +
+      "Effective CPM " + CRC.money(sp.realizedCPM, "USD", 0) + " · " + CRC.money(sp.perFollower * 1000, "USD") + " per 1,000 followers\n" +
       (sp.addOn ? "Includes add-ons: +" + Math.round(sp.addOn * 100) + "%\n" : "") + "creatorcalc";
     CRC.copy(txt, this);
   });
