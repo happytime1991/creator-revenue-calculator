@@ -111,3 +111,13 @@ python3 -m http.server 8000
 Checks worth repeating after edits: all five calculator tabs switch and recompute, currency
 grid updates after the FX fetch, copy buttons produce text, JSON-LD blocks parse as valid JSON,
 and no console errors.
+
+## Visitor stats
+
+Page views are counted by [GoatCounter](https://www.goatcounter.com/): cookie-free, aggregate only,
+no personal data, and visitors whose browser sends Do Not Track are not counted at all.
+The script lives just before `</body>` on every page except `embed.html`, which is shown inside other
+sites and would otherwise count their traffic.
+
+- Dashboard: <https://creatorcalc.goatcounter.com/>
+- Exclude your own views in one browser: open any page with `#toggle-goatcounter` at the end of the URL.
