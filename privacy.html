@@ -43,7 +43,7 @@
       <nav class="crumb" aria-label="Breadcrumb"><a href="./">Home</a><span class="sep">/</span><span>Privacy policy</span></nav>
       <span class="eyebrow">Privacy</span>
       <h1>Privacy policy</h1>
-      <p class="lead">Short version: the calculators run in your browser, nothing you type is sent to us, and there is no account to create. Advertising partners may set cookies — this page explains what that means and how to control it.</p>
+      <p class="lead">Short version: the calculators run in your browser, nothing you type is sent to us, and there is no account to create. Advertising partners may set cookies — this page explains what that means and how to control it. Visitor numbers are counted in aggregate, without cookies.</p>
       <p class="tiny" style="margin-top:10px">Last updated: 10 December 2026</p>
     </div>
   </section>
@@ -74,7 +74,8 @@
       <p>Where consent is required by law (for example in the EEA or UK), advertising partners are expected to obtain it before setting personalised advertising cookies. You can also use your browser's tracking-protection settings to limit cookies generally.</p>
 
       <h2>6. Analytics</h2>
-      <p>This site does not run Google Analytics or any other visitor-tracking script. We do not build profiles of readers or creators.</p>
+      <p>To see how many people use the site, which pages they read and which sites send them, each page loads a small script (about 3.5&nbsp;KB) from <a href="https://www.goatcounter.com/" target="_blank" rel="nofollow noopener">GoatCounter</a>, an open-source analytics service that works without cookies. It sends the address of the page you opened, the page that referred you to us, the country your request comes from, and general browser and screen-size information to <code>creatorcalc.goatcounter.com</code>.</p>
+      <p>GoatCounter keeps only daily and hourly totals — for example "one view of the TikTok calculator from Brazil on 10 December" — with no way to link one total to another. It sets no cookies and stores nothing in your browser, does not keep your IP address or the full user-agent string, and keeps no individual visit history. We cannot identify you, follow you to another site, or build a profile of readers or creators. If your browser sends Do Not Track, the script does not count the visit at all. This site does not run Google Analytics.</p>
 
       <h2>7. Children</h2>
       <p>The site is not directed at children under 13 and we do not knowingly collect information from them. Because no personal information is collected at all, there is nothing for a parent to request deletion of.</p>
@@ -127,5 +128,12 @@
     <span><a href="about.html">About</a> · <a href="privacy.html">Privacy</a></span>
   </div>
 </footer>
+    <!-- GoatCounter: cookie-free aggregate visitor stats; honours Do Not Track -->
+    <script>
+      window.goatcounter = {
+        no_onload: 'doNotTrack' in navigator && (navigator.doNotTrack === '1' || window.doNotTrack === '1')
+      };
+    </script>
+    <script data-goatcounter="https://creatorcalc.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

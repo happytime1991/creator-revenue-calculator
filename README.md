@@ -1,6 +1,7 @@
 # CreatorCalc — YouTube Shorts / TikTok / Reels revenue & sponsorship calculator
 
-A static, single-purpose tool site. No build step, no framework, no tracking.
+A static, single-purpose tool site. No build step, no framework. Page views are counted in aggregate with
+GoatCounter (cookie-free, no personal data, honours Do Not Track).
 
 Live URL (once Pages is on): **https://happytime1991.github.io/creator-revenue-calculator/**
 
