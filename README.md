@@ -12,7 +12,7 @@ Live URL (once Pages is on): **https://happytime1991.github.io/creator-revenue-c
 | `youtube-shorts-money-calculator.html` | Shorts-only calculator + Creator Pool explainer, RPM table by country, 5-question FAQ. |
 | `tiktok-money-calculator.html` | Creator Rewards calculator with a qualified-view slider, eligibility table, 5-question FAQ. |
 | `influencer-sponsorship-rate-calculator.html` | Brand-deal rate calculator, rate card by tier, add-on pricing, payment terms, 5-question FAQ. |
-| `about.html` | Method, 14 linked sources, editorial rules, contact. |
+| `about.html` | Method, 16 linked sources, editorial rules, contact. |
 | `privacy.html` | AdSense-ready privacy policy (cookies, opt-outs, no personal data collected). |
 | `assets/style.css` | Shared design system (dark, mint/violet, mobile first). |
 | `assets/calc.js` | All rate data and math (countries, niches, CPM bands, FX). |
@@ -53,6 +53,11 @@ KRW 1,319.41 · EUR 0.91912 · GBP 0.76645 · JPY 161.19.
 | Instagram Reels | $0.01–0.16, invite-only bonus | Instagram Help Center via Kineo, Nov 2026 |
 | YouTube long-form | $1.00–5.50 (US $4–8) | Dynamoi / MilX 2026 |
 | Brand deal CPM | $6.73 TikTok · $17.96 IG · $74.24 YT | Kolect, Aug 2025–Oct 2026 |
+
+Announced and dated: from 1 February 2027 YouTube pays out of the Shorts Creator Pool only to
+channels with 10M qualified Shorts views in the last 90 days, and new YPP applicants need 8,000
+watch hours or 20M Shorts views. The 45% share and the RPM data above are unchanged. Notes live
+on `youtube-shorts-money-calculator.html` and `index.html`.
 
 ## Deploying
 
